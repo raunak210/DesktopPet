@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mochi — animation preview</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f4fa;color:#302737;font:15px system-ui,sans-serif}main{max-width:1080px;margin:40px auto;padding:0 24px}header{display:flex;align-items:center;justify-content:space-between;gap:24px}h1{font-size:30px;margin:0 0 8px}p{color:#73667c;margin:0}button,input,select{font:inherit}button,select{border:1px solid #dfd5e7;border-radius:9px;background:white;color:inherit;padding:9px 12px;cursor:pointer}button[aria-pressed=true]{background:#6d4c85;color:white;border-color:#6d4c85}.layout{display:grid;grid-template-columns:220px 1fr;gap:20px;margin-top:28px}nav{max-height:680px;overflow:auto;display:grid;grid-template-columns:1fr;align-content:start;gap:6px;padding-right:6px}nav button{text-align:left}.panel{border:1px solid #e4dce9;border-radius:18px;background:white;overflow:hidden}.stage{position:relative;min-height:360px;display:grid;place-items:center;background-color:#eee9f2;background-image:linear-gradient(45deg,#e4ddeb 25%,transparent 25%),linear-gradient(-45deg,#e4ddeb 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#e4ddeb 75%),linear-gradient(-45deg,transparent 75%,#e4ddeb 75%);background-size:24px 24px;background-position:0 0,0 12px,12px -12px,-12px 0}.stage[data-bg=light]{background:#fff}.stage[data-bg=dark]{background:#22202c}.stage[data-bg=green]{background:#35bc89}canvas{display:block;max-width:100%;height:auto}#meta{padding:16px 20px;border-bottom:1px solid #eee7f2;display:flex;justify-content:space-between;gap:12px}#meta span{color:#73667c}.controls{padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}.controls label{display:flex;align-items:center;gap:8px}#filmstrip{display:flex;gap:6px;overflow:auto;padding:0 20px 20px}#filmstrip button{padding:4px;flex-shrink:0}#filmstrip canvas{width:72px;height:88px}footer{font-size:13px;color:#73667c;margin:20px 0}.error{color:#a2273b;padding:20px}@media(max-width:700px){main{margin:24px auto;padding:0 14px}.layout{grid-template-columns:1fr}nav{max-height:140px;grid-template-columns:repeat(3,1fr)}header{align-items:start;flex-direction:column;gap:12px}}
+</style>
+<main>
+<header><div><h1>Mochi in motion</h1><p>Every animation, with clean transparent artwork.</p></div><select id="background" aria-label="Preview background"><option value="checker">Transparency grid</option><option value="light">Light background</option><option value="dark">Dark background</option><option value="green">Green background</option></select></header>
+<div class="layout"><nav id="animations" aria-label="Animations"></nav><section class="panel"><div id="meta"><strong id="name">Loading…</strong><span id="detail"></span></div><div class="stage" id="stage"><canvas id="preview" width="640" height="420" aria-label="Animated pet preview"></canvas></div><div class="controls"><button id="play">Pause</button><button id="restart">Restart</button><button id="flip" aria-pressed="false">Mirror</button><label>Size <input id="size" type="range" min="90" max="250" value="180"></label><label>Speed <select id="speed"><option value="0.5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option></select></label></div><div id="filmstrip" aria-label="Individual frames"></div></section></div>
+<footer>Choose a pose to play its complete sequence. Select a small frame to inspect it. Single-action previews pause briefly at the end before repeating.</footer>
+</main>
+<script>
+const config = __PET_CONFIG__;
+const pictures = {};
+const canvas = document.getElementById('preview'), ctx = canvas.getContext('2d');
+let selected = 'idle', running = true, mirrored = false, elapsed = 0, previous = 0, fixed = null;
+const label = s => s.replace(/([a-z])([A-Z])/g,'$1 $2').replace(/^./,v=>v.toUpperCase());
+function indices(spec) {
+  return spec.split(',').flatMap(part => {
+    const range=part.split('-').map(Number);
+    if(range.length===1)return range;
+    const delta=range[0]<=range[1]?1:-1;
+    return Array.from({length:Math.abs(range[1]-range[0])+1},(_,i)=>range[0]+i*delta);
+  });
+}
+function framesFor(animation) {
+  return animation.frames.flatMap(entry=>{
+    const [name,range]=entry.split(':'), section=config.sections[name];
+    return (range===undefined?section.frames.map((_,i)=>i):indices(range)).map(index=>({section:{...section,anchorX:section.anchorXs?.[index]??section.anchorX,anchorY:section.anchorYs?.[index]??section.anchorY},rect:section.frames[index],image:pictures[section.sheet||'main']}));
+  });
+}
+function draw(context, frame, width, height, size, time=0, animation={}) {
+  const s=frame.section, r=frame.rect, w=r[2]-r[0], h=r[3]-r[1], k=size*(config.sizeFactor??1)/config.baseHeight*(s.scale??1);
+  const duration=animation.duration||1, phase=time/duration*Math.PI*2;
+  let lift=0, stretch=1;
+  if(animation.motion==='breathe')stretch+=.008*Math.sin(phase);
+  if(animation.motion==='tap')stretch+=.012*Math.sin(phase*4);
+  if(animation.motion==='walk')lift=.7*(1-Math.cos(phase*2));
+  if(animation.motion==='run'){lift=1.5*(1-Math.cos(phase*2));stretch+=.012*Math.sin(phase*2);}
+  context.clearRect(0,0,width,height);
+  context.save();context.translate(width/2,height-(height>100?65:10)-lift*size*(config.sizeFactor??1)/110);
+  context.scale((mirrored?-1:1)/Math.sqrt(stretch),stretch);
+  context.drawImage(frame.image,r[0],r[1],w,h,-s.anchorX*k,-(h-(s.anchorY||0))*k,w*k,h*k);
+  context.restore();
+}
+function choose(name) {
+  selected=name;elapsed=0;fixed=null;running=true;document.getElementById('play').textContent='Pause';
+  const a=config.animations[name],frames=framesFor(a);
+  document.getElementById('name').textContent=label(name);
+  document.getElementById('detail').textContent=`${frames.length} frames · ${a.fps||6} fps · ${a.loop===false?'single action':'loop'} · ${config.sizeFactor??1}× size`;
+  for(const button of document.querySelectorAll('nav button'))button.setAttribute('aria-pressed',String(button.dataset.name===name));
+  const strip=document.getElementById('filmstrip');strip.replaceChildren();
+  frames.forEach((frame,i)=>{
+    const button=document.createElement('button');button.title=`Frame ${i+1}`;
+    const small=document.createElement('canvas');small.width=144;small.height=176;
+    draw(small.getContext('2d'),frame,144,176,90/(config.sizeFactor??1));
+    button.appendChild(small);button.onclick=()=>{fixed=i;running=false;document.getElementById('play').textContent='Play';};
+    strip.appendChild(button);
+  });
+}
+function tick(stamp) {
+  const dt=previous?Math.min((stamp-previous)/1000,.1):0;previous=stamp;
+  if(running)elapsed+=dt*Number(document.getElementById('speed').value);
+  const a=config.animations[selected],frames=framesFor(a),fps=a.fps||6,duration=frames.length/fps;
+  const t=elapsed%(duration+(a.loop===false ? .6 : 0));
+  const index=fixed??(a.loop===false?Math.min(frames.length-1,Math.floor(t*fps)):Math.floor(t*fps)%frames.length);
+  draw(ctx,frames[index],canvas.width,canvas.height,Number(document.getElementById('size').value),Math.min(t,duration),{...a,duration});
+  requestAnimationFrame(tick);
+}
+document.getElementById('background').onchange=e=>document.getElementById('stage').dataset.bg=e.target.value;
+document.getElementById('play').onclick=e=>{running=!running;fixed=null;e.target.textContent=running?'Pause':'Play';};
+document.getElementById('restart').onclick=()=>choose(selected);
+document.getElementById('flip').onclick=e=>{mirrored=!mirrored;e.target.setAttribute('aria-pressed',String(mirrored));};
+async function start() {
+  await Promise.all(Object.entries({main:config.sheet,...config.sheets}).map(([key,file])=>new Promise((resolve,reject)=>{
+    const img=new Image();img.onload=()=>{pictures[key]=img;resolve();};img.onerror=()=>reject(new Error(`Cannot load ${file}`));img.src='../Resources/'+file;
+  })));
+  const nav=document.getElementById('animations');
+  for(const name of Object.keys(config.animations)){
+    const button=document.createElement('button');button.textContent=label(name);button.dataset.name=name;button.onclick=()=>choose(name);nav.appendChild(button);
+  }
+  const extent=Math.max(...Object.values(config.sections).flatMap(s=>s.frames.map(r=>Math.max(r[2]-r[0],r[3]-r[1])*(s.scale??1))));
+  const maxSize=Number(document.getElementById('size').max)*(config.sizeFactor??1);
+  canvas.width=Math.max(640,Math.ceil(extent/config.baseHeight*maxSize+80));
+  canvas.height=Math.max(420,Math.ceil(extent/config.baseHeight*maxSize+100));
+  choose('idle');requestAnimationFrame(tick);
+}
+start().catch(error=>{document.getElementById('stage').textContent=error.message;});
+</script>
+</html>

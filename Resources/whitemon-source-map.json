@@ -1,0 +1,1197 @@
+{
+  "source": "whitemon-source.png",
+  "poses": {
+    "idle": {
+      "rects": [
+        [
+          18,
+          46,
+          98,
+          150
+        ],
+        [
+          98,
+          48,
+          180,
+          150
+        ],
+        [
+          180,
+          48,
+          261,
+          151
+        ],
+        [
+          261,
+          45,
+          342,
+          150
+        ],
+        [
+          341,
+          45,
+          423,
+          151
+        ],
+        [
+          423,
+          45,
+          504,
+          151
+        ],
+        [
+          502,
+          45,
+          585,
+          151
+        ]
+      ],
+      "height": 160
+    },
+    "look": {
+      "rects": [
+        [
+          600,
+          49,
+          678,
+          152
+        ],
+        [
+          678,
+          49,
+          754,
+          152
+        ],
+        [
+          753,
+          48,
+          830,
+          152
+        ],
+        [
+          830,
+          48,
+          907,
+          153
+        ],
+        [
+          905,
+          49,
+          979,
+          153
+        ]
+      ],
+      "height": 160
+    },
+    "walk": {
+      "rects": [
+        [
+          1071,
+          56,
+          1146,
+          148
+        ],
+        [
+          1145,
+          56,
+          1223,
+          148
+        ],
+        [
+          1225,
+          55,
+          1299,
+          148
+        ],
+        [
+          1298,
+          53,
+          1371,
+          148
+        ],
+        [
+          1370,
+          48,
+          1444,
+          148
+        ],
+        [
+          1444,
+          48,
+          1519,
+          148
+        ]
+      ],
+      "height": 160
+    },
+    "run": {
+      "rects": [
+        [
+          14,
+          208,
+          109,
+          315
+        ],
+        [
+          109,
+          209,
+          199,
+          315
+        ],
+        [
+          202,
+          209,
+          291,
+          315
+        ],
+        [
+          289,
+          208,
+          383,
+          306
+        ],
+        [
+          385,
+          204,
+          478,
+          306
+        ],
+        [
+          482,
+          206,
+          575,
+          313
+        ]
+      ],
+      "height": 160
+    },
+    "jump": {
+      "rects": [
+        [
+          582,
+          230,
+          659,
+          320
+        ],
+        [
+          658,
+          213,
+          737,
+          306
+        ],
+        [
+          733,
+          186,
+          825,
+          292
+        ],
+        [
+          826,
+          214,
+          909,
+          308
+        ]
+      ],
+      "height": 160
+    },
+    "sit": {
+      "rects": [
+        [
+          929,
+          224,
+          1022,
+          320
+        ],
+        [
+          1024,
+          225,
+          1113,
+          319
+        ]
+      ],
+      "height": 145
+    },
+    "lounge": {
+      "rects": [
+        [
+          1110,
+          225,
+          1206,
+          320
+        ]
+      ],
+      "height": 140
+    },
+    "fly": {
+      "rects": [
+        [
+          1345,
+          205,
+          1437,
+          294
+        ],
+        [
+          1435,
+          194,
+          1525,
+          279
+        ]
+      ],
+      "height": 160
+    },
+    "happy": {
+      "rects": [
+        [
+          19,
+          371,
+          125,
+          486
+        ]
+      ],
+      "height": 160
+    },
+    "excited": {
+      "rects": [
+        [
+          137,
+          382,
+          238,
+          487
+        ]
+      ],
+      "height": 160
+    },
+    "annoyed": {
+      "rects": [
+        [
+          244,
+          376,
+          345,
+          480
+        ]
+      ],
+      "height": 160
+    },
+    "sad": {
+      "rects": [
+        [
+          346,
+          378,
+          439,
+          481
+        ]
+      ],
+      "height": 160
+    },
+    "pout": {
+      "rects": [
+        [
+          444,
+          377,
+          536,
+          481
+        ]
+      ],
+      "height": 160
+    },
+    "confused": {
+      "rects": [
+        [
+          534,
+          387,
+          623,
+          484
+        ]
+      ],
+      "height": 160
+    },
+    "cry": {
+      "rects": [
+        [
+          621,
+          382,
+          709,
+          485
+        ]
+      ],
+      "height": 160
+    },
+    "content": {
+      "rects": [
+        [
+          708,
+          382,
+          804,
+          486
+        ]
+      ],
+      "height": 160
+    },
+    "sleep": {
+      "rects": [
+        [
+          1237,
+          226,
+          1336,
+          322
+        ]
+      ],
+      "height": 138
+    },
+    "love": {
+      "rects": [
+        [
+          929,
+          384,
+          1024,
+          489
+        ]
+      ],
+      "height": 160
+    },
+    "bliss": {
+      "rects": [
+        [
+          1042,
+          380,
+          1137,
+          489
+        ]
+      ],
+      "height": 160
+    },
+    "shy": {
+      "rects": [
+        [
+          1139,
+          382,
+          1233,
+          490
+        ]
+      ],
+      "height": 160
+    },
+    "heart": {
+      "rects": [
+        [
+          1242,
+          384,
+          1341,
+          490
+        ]
+      ],
+      "height": 160
+    },
+    "dance": {
+      "rects": [
+        [
+          17,
+          546,
+          128,
+          647
+        ],
+        [
+          132,
+          545,
+          244,
+          647
+        ],
+        [
+          262,
+          536,
+          368,
+          647
+        ],
+        [
+          388,
+          537,
+          508,
+          648
+        ]
+      ],
+      "height": 160
+    },
+    "laugh": {
+      "rects": [
+        [
+          533,
+          550,
+          631,
+          650
+        ],
+        [
+          635,
+          548,
+          736,
+          651
+        ],
+        [
+          740,
+          548,
+          833,
+          650
+        ]
+      ],
+      "height": 160
+    },
+    "shock": {
+      "rects": [
+        [
+          853,
+          548,
+          952,
+          649
+        ],
+        [
+          961,
+          548,
+          1063,
+          651
+        ],
+        [
+          1062,
+          548,
+          1163,
+          652
+        ]
+      ],
+      "height": 160
+    },
+    "yawn": {
+      "rects": [
+        [
+          1177,
+          553,
+          1295,
+          655
+        ],
+        [
+          1295,
+          559,
+          1408,
+          662
+        ]
+      ],
+      "height": 160
+    },
+    "nap": {
+      "rects": [
+        [
+          1397,
+          566,
+          1528,
+          655
+        ]
+      ],
+      "height": 115
+    },
+    "think": {
+      "rects": [
+        [
+          21,
+          706,
+          127,
+          819
+        ]
+      ],
+      "height": 145
+    },
+    "cheer": {
+      "rects": [
+        [
+          138,
+          693,
+          245,
+          805
+        ]
+      ],
+      "height": 160
+    },
+    "wink": {
+      "rects": [
+        [
+          268,
+          695,
+          383,
+          805
+        ]
+      ],
+      "height": 160
+    },
+    "hug": {
+      "rects": [
+        [
+          421,
+          689,
+          535,
+          817
+        ]
+      ],
+      "height": 160
+    },
+    "reading": {
+      "rects": [
+        [
+          546,
+          691,
+          655,
+          816
+        ]
+      ],
+      "height": 153
+    },
+    "giggle": {
+      "rects": [
+        [
+          661,
+          693,
+          774,
+          805
+        ]
+      ],
+      "height": 160
+    },
+    "notice": {
+      "rects": [
+        [
+          781,
+          695,
+          887,
+          811
+        ]
+      ],
+      "height": 160
+    },
+    "dizzy": {
+      "rects": [
+        [
+          895,
+          699,
+          991,
+          808
+        ]
+      ],
+      "height": 160
+    },
+    "gaming": {
+      "rects": [
+        [
+          17,
+          861,
+          122,
+          987
+        ]
+      ],
+      "height": 154
+    },
+    "book": {
+      "rects": [
+        [
+          133,
+          862,
+          240,
+          988
+        ]
+      ],
+      "height": 154
+    },
+    "working": {
+      "rects": [
+        [
+          251,
+          862,
+          366,
+          990
+        ],
+        [
+          621,
+          872,
+          737,
+          990
+        ]
+      ],
+      "height": 154
+    },
+    "snack": {
+      "rects": [
+        [
+          371,
+          861,
+          485,
+          992
+        ]
+      ],
+      "height": 154
+    },
+    "drinking": {
+      "rects": [
+        [
+          488,
+          859,
+          608,
+          990
+        ]
+      ],
+      "height": 154
+    },
+    "studying": {
+      "rects": [
+        [
+          741,
+          863,
+          850,
+          989
+        ],
+        [
+          851,
+          870,
+          975,
+          995
+        ]
+      ],
+      "height": 154
+    },
+    "ko": {
+      "rects": [
+        [
+          1110,
+          225,
+          1206,
+          320
+        ]
+      ],
+      "height": 120
+    },
+    "sleepy": {
+      "rects": [
+        [
+          1290,
+          868,
+          1407,
+          990
+        ]
+      ],
+      "height": 160
+    },
+    "celebrate": {
+      "rects": [
+        [
+          1412,
+          865,
+          1526,
+          991
+        ]
+      ],
+      "height": 160
+    }
+  },
+  "actions": {
+    "idle": {
+      "pose": "idle",
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "motion": "breathe"
+    },
+    "look": {
+      "pose": "look",
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        2,
+        1
+      ],
+      "motion": "breathe",
+      "faces": "left"
+    },
+    "lookSide": {
+      "pose": "look",
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        2,
+        1
+      ],
+      "motion": "breathe",
+      "faces": "left"
+    },
+    "walk": {
+      "pose": "walk",
+      "sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2
+      ],
+      "motion": "walk",
+      "faces": "right"
+    },
+    "run": {
+      "pose": "run",
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "motion": "run",
+      "faces": "left"
+    },
+    "climb": {
+      "pose": "run",
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "motion": "climb",
+      "faces": "left"
+    },
+    "jumpUp": {
+      "pose": "jump",
+      "sequence": [
+        0,
+        1,
+        2
+      ],
+      "motion": "rise",
+      "faces": "front"
+    },
+    "jumpDown": {
+      "pose": "jump",
+      "sequence": [
+        2,
+        3
+      ],
+      "motion": "fall",
+      "faces": "front"
+    },
+    "land": {
+      "pose": "jump",
+      "sequence": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "motion": "land",
+      "faces": "front"
+    },
+    "fall": {
+      "pose": "shock",
+      "sequence": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "motion": "fall"
+    },
+    "fly": {
+      "pose": "fly",
+      "sequence": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "motion": "fly",
+      "faces": "front"
+    },
+    "hover": {
+      "pose": "fly",
+      "sequence": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "motion": "hover",
+      "faces": "front"
+    },
+    "sit": {
+      "pose": "sit",
+      "sequence": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "motion": "breathe"
+    },
+    "sitLook": {
+      "pose": "sit",
+      "sequence": [
+        0,
+        1
+      ],
+      "motion": "look"
+    },
+    "lounge": {
+      "pose": "lounge",
+      "sequence": [
+        0
+      ],
+      "motion": "breathe"
+    },
+    "sleep": {
+      "pose": "sleep",
+      "sequence": [
+        0
+      ],
+      "motion": "breathe"
+    },
+    "yawn": {
+      "pose": "yawn",
+      "sequence": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "motion": "yawn"
+    },
+    "wake": {
+      "pose": "sleep",
+      "sequence": [
+        0
+      ],
+      "motion": "wake"
+    },
+    "happy": {
+      "pose": "happy",
+      "sequence": [
+        0
+      ],
+      "motion": "bounce"
+    },
+    "excited": {
+      "pose": "excited",
+      "sequence": [
+        0
+      ],
+      "motion": "cheer"
+    },
+    "smug": {
+      "pose": "annoyed",
+      "sequence": [
+        0
+      ],
+      "motion": "shake"
+    },
+    "surprised": {
+      "pose": "shock",
+      "sequence": [
+        0,
+        1,
+        2
+      ],
+      "motion": "bounce"
+    },
+    "content": {
+      "pose": "content",
+      "sequence": [
+        0
+      ],
+      "motion": "breathe"
+    },
+    "giggle": {
+      "pose": "giggle",
+      "sequence": [
+        0
+      ],
+      "motion": "giggle"
+    },
+    "cry": {
+      "pose": "cry",
+      "sequence": [
+        0
+      ],
+      "motion": "sob"
+    },
+    "wink": {
+      "pose": "wink",
+      "sequence": [
+        0
+      ],
+      "motion": "sway"
+    },
+    "bliss": {
+      "pose": "bliss",
+      "sequence": [
+        0
+      ],
+      "motion": "sway"
+    },
+    "thumbsUp": {
+      "pose": "celebrate",
+      "sequence": [
+        0
+      ],
+      "motion": "nod"
+    },
+    "love": {
+      "pose": "heart",
+      "sequence": [
+        0
+      ],
+      "motion": "sway"
+    },
+    "confused": {
+      "pose": "confused",
+      "sequence": [
+        0
+      ],
+      "motion": "look"
+    },
+    "chatty": {
+      "pose": "laugh",
+      "sequence": [
+        0,
+        1,
+        2
+      ],
+      "motion": "talk"
+    },
+    "flex": {
+      "pose": "cheer",
+      "sequence": [
+        0
+      ],
+      "motion": "cheer"
+    },
+    "pout": {
+      "pose": "pout",
+      "sequence": [
+        0
+      ],
+      "motion": "breathe"
+    },
+    "laugh": {
+      "pose": "laugh",
+      "sequence": [
+        0,
+        1,
+        2
+      ],
+      "motion": "giggle"
+    },
+    "shocked": {
+      "pose": "shock",
+      "sequence": [
+        0,
+        1,
+        2
+      ],
+      "motion": "shock"
+    },
+    "dance": {
+      "pose": "dance",
+      "sequence": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "motion": "dance"
+    },
+    "wave": {
+      "pose": "excited",
+      "sequence": [
+        0
+      ],
+      "motion": "wave"
+    },
+    "think": {
+      "pose": "think",
+      "sequence": [
+        0
+      ],
+      "motion": "look"
+    },
+    "idea": {
+      "pose": "celebrate",
+      "sequence": [
+        0
+      ],
+      "motion": "nod"
+    },
+    "hug": {
+      "pose": "hug",
+      "sequence": [
+        0
+      ],
+      "motion": "sway"
+    },
+    "eat": {
+      "pose": "snack",
+      "sequence": [
+        0
+      ],
+      "motion": "eat"
+    },
+    "peek": {
+      "pose": "notice",
+      "sequence": [
+        0
+      ],
+      "motion": "peek"
+    },
+    "notice": {
+      "pose": "notice",
+      "sequence": [
+        0
+      ],
+      "motion": "nod"
+    },
+    "gaming": {
+      "pose": "gaming",
+      "sequence": [
+        0
+      ],
+      "motion": "tap"
+    },
+    "reading": {
+      "pose": "book",
+      "sequence": [
+        0
+      ],
+      "motion": "look"
+    },
+    "cheer": {
+      "pose": "cheer",
+      "sequence": [
+        0
+      ],
+      "motion": "cheer"
+    },
+    "shy": {
+      "pose": "shy",
+      "sequence": [
+        0
+      ],
+      "motion": "sway"
+    },
+    "working": {
+      "pose": "working",
+      "sequence": [
+        0,
+        1
+      ],
+      "motion": "tap"
+    },
+    "studying": {
+      "pose": "studying",
+      "sequence": [
+        0,
+        1
+      ],
+      "motion": "tap"
+    },
+    "ramen": {
+      "pose": "snack",
+      "sequence": [
+        0
+      ],
+      "motion": "eat"
+    },
+    "drinking": {
+      "pose": "drinking",
+      "sequence": [
+        0
+      ],
+      "motion": "sip"
+    },
+    "singing": {
+      "pose": "laugh",
+      "sequence": [
+        0,
+        1,
+        2
+      ],
+      "motion": "talk"
+    },
+    "plushie": {
+      "pose": "hug",
+      "sequence": [
+        0
+      ],
+      "motion": "sway"
+    },
+    "snack": {
+      "pose": "snack",
+      "sequence": [
+        0
+      ],
+      "motion": "eat"
+    },
+    "click": {
+      "pose": "giggle",
+      "sequence": [
+        0
+      ],
+      "motion": "poke"
+    },
+    "hit": {
+      "pose": "sad",
+      "sequence": [
+        0
+      ],
+      "motion": "hit"
+    },
+    "ko": {
+      "pose": "ko",
+      "sequence": [
+        0
+      ],
+      "motion": "breathe"
+    },
+    "recover": {
+      "pose": "ko",
+      "sequence": [
+        0
+      ],
+      "motion": "recover"
+    },
+    "dizzy": {
+      "pose": "dizzy",
+      "sequence": [
+        0
+      ],
+      "motion": "dizzy"
+    },
+    "drag": {
+      "pose": "shock",
+      "sequence": [
+        0,
+        1,
+        2
+      ],
+      "motion": "drag"
+    }
+  }
+}

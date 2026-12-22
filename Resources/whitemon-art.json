@@ -1,0 +1,72 @@
+[
+  {"id":"movement","rows":[
+    ["idle","Front-facing gentle breathing and blink: open eyes, half blink, closed, reopen. Planted feet."],
+    ["look","Three-quarter LEFT view, curious eyes scan, slight head tilt and blink, returning to initial pose."],
+    ["lookSide","LEFT profile, eyes glance farther left then return; tiny curious hand movement."],
+    ["walk","LEFT facing six-phase walking gait in place: alternating foot contacts, passing steps and arm swings."],
+    ["run","LEFT facing running gait in place: forward lean, alternate foot contacts, extended and tucked steps."],
+    ["climb","LEFT facing upright climbing in place: alternate arm reaches and foot lifts, no wall drawn."]]},
+  {"id":"air","rows":[
+    ["jumpUp","LEFT facing single action: crouch, spring, extend feet, spread arms, reach apex. Same cell centre; physics supplies travel."],
+    ["jumpDown","LEFT facing single action: arms wide, lower arms, feet extend, brace for landing. Same cell centre."],
+    ["land","LEFT facing single action: feet touch, shell squashes slightly, rebound, settle upright. Feet on baseline."],
+    ["fall","Front-facing falling loop: startled expression, arms flail gently, dangling feet. Stable body centre."],
+    ["fly","LEFT facing magical flight loop: joyous expression, arms paddle through six phases, feet tucked. No wings. Stable body centre."],
+    ["hover","LEFT facing calm hovering loop: small arm paddles, soft smile and blinking, feet tucked. No wings. Stable body centre."]]},
+  {"id":"rest","rows":[
+    ["sit","Front-facing seated on shell, feet out, relaxed blinking and breathing."],
+    ["sitLook","Seated on shell, feet out, curious slight head turns and eye tracking."],
+    ["lounge","Reclining comfortably on side, head rests on one tiny arm, sleepy blinking. Whole body fits cell."],
+    ["sleep","Curled on side with closed eyes, peaceful slow breathing; no pillow or text."],
+    ["yawn","Single action: droopy eyes, mouth opens, full yawn and stretch, close mouth, relax."],
+    ["wake","Single action: sleeping curled on side, eyes open, prop up, sit, stretch arms, stand awake."]]},
+  {"id":"joy","rows":[
+    ["happy","Front-facing smiling, arms slightly raised, small joyous sway and blinking."],
+    ["excited","Excited open smile, tiny arms pumping, rocking from foot to foot."],
+    ["giggle","Small giggle with hand at mouth, cheeks raised, eyes narrowing and opening."],
+    ["laugh","Belly laugh with eyes squeezed, open laughing mouth, hands on shell, slight shoulder shakes."],
+    ["dance","In-place dance: lean left, lift one foot, centre, lean right, lift opposite foot, centre. Arms swing."],
+    ["cheer","Both hands raised cheering, alternate fist pumps, happy open mouth."]]},
+  {"id":"affection","rows":[
+    ["content","Calm front-facing content smile, soft eyes and gentle breathing."],
+    ["bliss","Eyes closed in bliss while being petted, rosy cheeks, slight head tilt and tiny hands held together."],
+    ["wink","Playful wink cycle: both eyes open, close one eye, hold wink with hand raised, reopen."],
+    ["love","Affectionate smile and heart-shaped eyes, hands near cheeks, subtle sway. No floating effects."],
+    ["hug","Hugs one large pink heart to shell, squeezes and relaxes, soft happy eyes. Heart remains consistent."],
+    ["shy","Blushing, head gently lowered, hands touch together, glance up then down."]]},
+  {"id":"moods","rows":[
+    ["smug","Annoyed grumpy expression, arms crossed, small impatient foot tap. Preserve cute face."],
+    ["cry","Sad crying eyes, small tears on cheeks, hands rub eyes then lower; no detached effects."],
+    ["confused","Puzzled face, tilt head slightly left then right, tiny hand scratches head."],
+    ["pout","Puffed cheeks and pouting mouth, hands on hips, subtle breathing."],
+    ["shocked","Single action: calm, eyes widen, mouth round, arms spring out, brief recoil, hold startled pose."],
+    ["surprised","Round surprised mouth, raised eyebrows and hands, blink and recover to starting surprised expression."]]},
+  {"id":"gestures","rows":[
+    ["thumbsUp","One tiny hand raised in approving thumbs-up-like gesture, happy nod, smiling blink."],
+    ["chatty","Front-facing talking cycle: mouth open and closed, small alternating conversational hand gestures."],
+    ["flex","Both tiny arms held up proudly in a flex, little confident chest lift and grin."],
+    ["wave","Front-facing friendly wave, one raised hand sweeps left to right and back, smiling."],
+    ["think","Thoughtful hand at chin, eyes glance up, subtle blink and head tilt."],
+    ["idea","Bright realization, smile opens, one finger-like tiny arm points upward, delighted nod. No bulb or text."]]},
+  {"id":"activities","rows":[
+    ["gaming","Seated holding dark purple game controller, alternating button presses, focused then happy face."],
+    ["reading","Seated with open red book, eyes track page, subtle page turn, return to reading."],
+    ["working","Seated at small lavender laptop, alternating hand typing and blink. No logos."],
+    ["studying","Seated with open notebook and pencil, small writing strokes, thoughtful eyes."],
+    ["singing","Holding small microphone, singing mouth changes and light arm sway."],
+    ["plushie","Seated hugging small soft pink bunny plush, squeeze and release, affectionate blink."]]},
+  {"id":"snacks","rows":[
+    ["eat","Seated holding small rice ball, bring to mouth, nibble, lower, chew, smile."],
+    ["ramen","Seated with ramen bowl, lift noodles with chopsticks, slurp, chew and smile."],
+    ["drinking","Seated holding bubble tea cup with straw, small sips and content blink."],
+    ["snack","Seated holding popcorn carton, take kernel, bring to mouth, chew, lower hand."],
+    ["peek","LEFT facing peeking: lean slightly left, hide face behind hands then reveal smile. No wall, full body visible."],
+    ["notice","Alert curious face, head lifts slightly, eyes widen and tiny arms lift, return to attentive pose."]]},
+  {"id":"reactions","rows":[
+    ["click","Single action: neutral, surprised by poke, slight recoil, happy giggle, settle smiling."],
+    ["hit","Single action: upright, recoil from bump, tilt back with squeezed eyes, recover balance, hold wincing pose."],
+    ["ko","Lying on side dazed, closed spiral-like eyes, small breathing motion; whole shell and feet visible."],
+    ["recover","Single action: lying on side, prop up, sit, crouch, stand, steady happy upright pose."],
+    ["dizzy","Upright with dazed spiral eyes, wobble head gently left and right, hands reach out for balance."],
+    ["drag","Held aloft by invisible hand: shell upright, arms lifted and feet dangling, small worried flail. No hand drawn."]]}
+]

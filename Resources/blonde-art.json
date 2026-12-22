@@ -1,0 +1,138 @@
+{
+  "method": "built-in image generation",
+  "actions": 60,
+  "drawings": 480,
+  "reference": "Chibi Blonde Girl Sprite Sheet.png",
+  "atlases": [
+    {
+      "file": "blonde-movement.png",
+      "width": 1448,
+      "height": 1086,
+      "actions": [
+        "idle",
+        "look",
+        "lookSide",
+        "walk",
+        "run",
+        "climb"
+      ]
+    },
+    {
+      "file": "blonde-air.png",
+      "width": 1448,
+      "height": 1086,
+      "actions": [
+        "jumpUp",
+        "jumpDown",
+        "land",
+        "fall",
+        "fly",
+        "hover"
+      ]
+    },
+    {
+      "file": "blonde-rest.png",
+      "width": 1448,
+      "height": 1086,
+      "actions": [
+        "sit",
+        "sitLook",
+        "lounge",
+        "sleep",
+        "yawn",
+        "wake"
+      ]
+    },
+    {
+      "file": "blonde-joy.png",
+      "width": 1448,
+      "height": 1086,
+      "actions": [
+        "happy",
+        "excited",
+        "giggle",
+        "laugh",
+        "dance",
+        "cheer"
+      ]
+    },
+    {
+      "file": "blonde-affection.png",
+      "width": 1448,
+      "height": 1086,
+      "actions": [
+        "content",
+        "bliss",
+        "wink",
+        "love",
+        "hug",
+        "shy"
+      ]
+    },
+    {
+      "file": "blonde-moods.png",
+      "width": 1448,
+      "height": 1086,
+      "actions": [
+        "smug",
+        "cry",
+        "confused",
+        "pout",
+        "shocked",
+        "surprised"
+      ]
+    },
+    {
+      "file": "blonde-gestures.png",
+      "width": 1448,
+      "height": 1086,
+      "actions": [
+        "thumbsUp",
+        "chatty",
+        "flex",
+        "wave",
+        "think",
+        "idea"
+      ]
+    },
+    {
+      "file": "blonde-activities.png",
+      "width": 1448,
+      "height": 1086,
+      "actions": [
+        "gaming",
+        "reading",
+        "working",
+        "studying",
+        "singing",
+        "plushie"
+      ]
+    },
+    {
+      "file": "blonde-snacks.png",
+      "width": 1448,
+      "height": 1086,
+      "actions": [
+        "eat",
+        "ramen",
+        "drinking",
+        "snack",
+        "peek",
+        "notice"
+      ]
+    },
+    {
+      "file": "blonde-reactions.png",
+      "width": 1448,
+      "height": 1086,
+      "actions": [
+        "click",
+        "hit",
+        "ko",
+        "recover",
+        "dizzy",
+        "drag"
+      ]
+    }
+  ]
+}

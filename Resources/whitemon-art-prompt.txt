@@ -1,0 +1,14 @@
+Use case: illustration-story. Asset type: production 2D desktop-pet sprite atlas.
+Use Voices/Togeni Chibi Emote Sticker Sheet.png ONLY as reference for Whitemon character and style.
+Create a NEW transparent RGBA atlas, exactly 6 columns by 6 rows, 36 isolated complete drawings,
+square 1536x1536 canvas. Equal 256x256 cells. Generous clear margins; no grid, captions, labels,
+text, scenery, shadows or floating effects. Match reference: cream five-pointed Whitemon head,
+white round eggshell with consistent red and blue triangle markings, tiny cream hands and feet,
+dark outlines, soft pastel cel shading. NO humans, clothing, hair, wings or evolution.
+Fixed camera, same character scale: upright character about 165 pixels tall, centred x=128
+in each cell, feet at y=216. All spikes/hands/props fit safely inside each cell.
+Each row contains six successive DIFFERENT keyframes of ONE action, played left to right.
+Loops return smoothly to starting pose; single actions progress and finish holding final pose.
+Keep shell markings and body shape consistent. Actual transparent background, not purple,
+white or checkerboard. Append the six row descriptions from whitemon-art.json
+for the requested atlas, in order, numbered 1 through 6.

@@ -1,0 +1,239 @@
+{
+  "character": "Whitemon 2",
+  "method": "built-in image generation",
+  "columns": 8,
+  "rows": 6,
+  "uniqueDrawings": 480,
+  "atlases": [
+    {
+      "id": "movement",
+      "file": "whitemon2-movement-smooth.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "idle",
+        "look",
+        "lookSide",
+        "walk",
+        "run",
+        "climb"
+      ]
+    },
+    {
+      "id": "air",
+      "file": "whitemon2-air-smooth.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "jumpUp",
+        "jumpDown",
+        "land",
+        "fall",
+        "fly",
+        "hover"
+      ]
+    },
+    {
+      "id": "rest",
+      "file": "whitemon2-rest-smooth.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "sit",
+        "sitLook",
+        "lounge",
+        "sleep",
+        "yawn",
+        "wake"
+      ]
+    },
+    {
+      "id": "joy",
+      "file": "whitemon2-joy-smooth.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "happy",
+        "excited",
+        "giggle",
+        "laugh",
+        "dance",
+        "cheer"
+      ]
+    },
+    {
+      "id": "affection",
+      "file": "whitemon2-affection-smooth.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "content",
+        "bliss",
+        "wink",
+        "love",
+        "hug",
+        "shy"
+      ]
+    },
+    {
+      "id": "moods",
+      "file": "whitemon2-moods-smooth.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "smug",
+        "cry",
+        "confused",
+        "pout",
+        "shocked",
+        "surprised"
+      ]
+    },
+    {
+      "id": "gestures",
+      "file": "whitemon2-gestures-smooth.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "thumbsUp",
+        "chatty",
+        "flex",
+        "wave",
+        "think",
+        "idea"
+      ]
+    },
+    {
+      "id": "activities",
+      "file": "whitemon2-activities-smooth.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "gaming",
+        "reading",
+        "working",
+        "studying",
+        "singing",
+        "plushie"
+      ]
+    },
+    {
+      "id": "snacks",
+      "file": "whitemon2-snacks-smooth.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "eat",
+        "ramen",
+        "drinking",
+        "snack",
+        "peek",
+        "notice"
+      ]
+    },
+    {
+      "id": "reactions",
+      "file": "whitemon2-reactions-smooth.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "click",
+        "hit",
+        "ko",
+        "recover",
+        "dizzy",
+        "drag"
+      ]
+    }
+  ]
+}

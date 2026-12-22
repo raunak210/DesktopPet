@@ -1,0 +1,257 @@
+{
+  "character": "Whitemon 3",
+  "method": "built-in image generation, adapted flight frames and supplied reaction poses",
+  "columns": 8,
+  "rows": 6,
+  "frames": 480,
+  "generatedFrames": 336,
+  "adaptedFrames": 144,
+  "adaptationRecipe": "output/whitemon3/adapted-frames.json",
+  "reactionRevision": "output/whitemon3-revision/source-poses.json",
+  "flightOnly": false,
+  "sizeFactor": 1.2,
+  "behaviour": "Standard walking, running, throwing, impacts, fainting and optional flight",
+  "visualHoverLift": 12,
+  "atlases": [
+    {
+      "id": "movement",
+      "file": "whitemon3-movement.png",
+      "method": "generated",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "idle",
+        "look",
+        "lookSide",
+        "walk",
+        "run",
+        "climb"
+      ]
+    },
+    {
+      "id": "air",
+      "file": "whitemon3-air.png",
+      "method": "generated",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "jumpUp",
+        "jumpDown",
+        "land",
+        "fall",
+        "fly",
+        "hover"
+      ]
+    },
+    {
+      "id": "rest",
+      "file": "whitemon3-rest.png",
+      "method": "generated",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "sit",
+        "sitLook",
+        "lounge",
+        "sleep",
+        "yawn",
+        "wake"
+      ]
+    },
+    {
+      "id": "joy",
+      "file": "whitemon3-joy.png",
+      "method": "generated",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "happy",
+        "excited",
+        "giggle",
+        "laugh",
+        "dance",
+        "cheer"
+      ]
+    },
+    {
+      "id": "affection",
+      "file": "whitemon3-affection.png",
+      "method": "generated",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "content",
+        "bliss",
+        "wink",
+        "love",
+        "hug",
+        "shy"
+      ]
+    },
+    {
+      "id": "moods",
+      "file": "whitemon3-moods.png",
+      "method": "adapted",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "smug",
+        "cry",
+        "confused",
+        "pout",
+        "shocked",
+        "surprised"
+      ]
+    },
+    {
+      "id": "gestures",
+      "file": "whitemon3-gestures.png",
+      "method": "adapted",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "thumbsUp",
+        "chatty",
+        "flex",
+        "wave",
+        "think",
+        "idea"
+      ]
+    },
+    {
+      "id": "activities",
+      "file": "whitemon3-activities.png",
+      "method": "generated",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "gaming",
+        "reading",
+        "working",
+        "studying",
+        "singing",
+        "plushie"
+      ]
+    },
+    {
+      "id": "snacks",
+      "file": "whitemon3-snacks.png",
+      "method": "generated",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "eat",
+        "ramen",
+        "drinking",
+        "snack",
+        "peek",
+        "notice"
+      ]
+    },
+    {
+      "id": "reactions",
+      "file": "whitemon3-reactions.png",
+      "method": "adapted",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "registeredX": true,
+      "actions": [
+        "click",
+        "hit",
+        "ko",
+        "recover",
+        "dizzy",
+        "drag"
+      ]
+    }
+  ]
+}

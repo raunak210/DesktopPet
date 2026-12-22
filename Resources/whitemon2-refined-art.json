@@ -1,0 +1,29 @@
+{
+  "character": "Whitemon 2",
+  "method": "direct deformation of existing sprite frames",
+  "actions": 60,
+  "frames": 480,
+  "sizeFactor": 2.0,
+  "bodyWidthIncrease": 0.12,
+  "layout": {
+    "columns": 8,
+    "rows": 6,
+    "cellPixels": 213,
+    "width": 1704,
+    "height": 1278
+  },
+  "sources": "Resources/whitemon2-*-smooth.png",
+  "runtimeConfig": "Resources/whitemon2.json",
+  "atlases": [
+    "whitemon2-movement-refined.png",
+    "whitemon2-activities-refined.png",
+    "whitemon2-affection-refined.png",
+    "whitemon2-air-refined.png",
+    "whitemon2-gestures-refined.png",
+    "whitemon2-joy-refined.png",
+    "whitemon2-moods-refined.png",
+    "whitemon2-reactions-refined.png",
+    "whitemon2-rest-refined.png",
+    "whitemon2-snacks-refined.png"
+  ]
+}

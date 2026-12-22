@@ -1,0 +1,361 @@
+{
+  "columns": 8,
+  "rowsPerAtlas": 6,
+  "frameRates": {
+    "idle": 6,
+    "look": 6,
+    "lookSide": 6,
+    "walk": 12,
+    "run": 18,
+    "climb": 12,
+    "jumpUp": 24,
+    "jumpDown": 24,
+    "land": 32,
+    "fall": 10,
+    "fly": 12,
+    "hover": 8,
+    "sit": 6,
+    "sitLook": 6,
+    "lounge": 4,
+    "sleep": 4,
+    "yawn": 6,
+    "wake": 8,
+    "happy": 8,
+    "excited": 12,
+    "giggle": 12,
+    "laugh": 12,
+    "dance": 12,
+    "cheer": 12,
+    "content": 6,
+    "bliss": 6,
+    "wink": 8,
+    "love": 6,
+    "hug": 6,
+    "shy": 6,
+    "smug": 6,
+    "cry": 6,
+    "confused": 6,
+    "pout": 6,
+    "shocked": 12,
+    "surprised": 8,
+    "thumbsUp": 8,
+    "chatty": 10,
+    "flex": 8,
+    "wave": 10,
+    "think": 6,
+    "idea": 8,
+    "gaming": 10,
+    "reading": 6,
+    "working": 10,
+    "studying": 8,
+    "singing": 8,
+    "plushie": 6,
+    "eat": 8,
+    "ramen": 8,
+    "drinking": 6,
+    "snack": 8,
+    "peek": 6,
+    "notice": 8,
+    "click": 12,
+    "hit": 16,
+    "ko": 4,
+    "recover": 8,
+    "dizzy": 8,
+    "drag": 8
+  },
+  "rowCropOffsets": {},
+  "atlases": [
+    {
+      "id": "movement",
+      "rows": [
+        [
+          "idle",
+          "Hover in place with a slow continuous small-amplitude wing flap and a gentle blink. Body remains centered with no ground contact."
+        ],
+        [
+          "look",
+          "Hover, glance left, slight curious head tilt and return. Keep viewpoint and wing rhythm stable."
+        ],
+        [
+          "lookSide",
+          "LEFT PROFILE hovering throughout; subtle eye glance and gentle wing motion. Do not rotate toward the camera."
+        ],
+        [
+          "walk",
+          "Slow LEFT-facing flying in place: eight evenly spaced wing-flap phases. Broad wings move smoothly up then down and back up, body stays registered."
+        ],
+        [
+          "run",
+          "Sustained LEFT-facing airborne DASH in place. Rounded body held at a constant low horizontal forward lean, wings swept backward, tiny feet tucked. Eight small wing adjustments with an even subtle pulse. No running strides, ground, dust, speed streaks or afterimages. Last frame flows into first."
+        ],
+        [
+          "climb",
+          "LEFT-facing upward flight in place: tilted upward slightly, broad wings in eight evenly spaced flap phases. No wall or hand climbing."
+        ]
+      ]
+    },
+    {
+      "id": "air",
+      "rows": [
+        [
+          "jumpUp",
+          "Eight progressive phases of an upward flight boost: shallow dip, wings sweep down, upward tilt, level off into hover. Character stays centered; physics supplies travel."
+        ],
+        [
+          "jumpDown",
+          "Eight progressive phases of a controlled airborne descent: gentle downward tilt, wings widen to brake, level out into hover. Never touch the ground."
+        ],
+        [
+          "land",
+          "Airborne braking and settling into a stationary hover: wings spread, tiny body bob, settle. No landing or foot contact."
+        ],
+        [
+          "fall",
+          "Controlled downward floating in place with broad wings stabilizing, subtle concerned eyes. Always flying, no ground."
+        ],
+        [
+          "fly",
+          "Cruising LEFT-facing flight in place. Eight even consecutive phases of a smooth moderate-amplitude wing flap. Consistent rounded body, crown and markings."
+        ],
+        [
+          "hover",
+          "Stationary hovering, eight restrained continuous wing beats. Small vertical bob, friendly smile."
+        ]
+      ]
+    },
+    {
+      "id": "rest",
+      "rows": [
+        [
+          "sit",
+          "Relaxed airborne rest: tiny feet tucked, wings open holding a slow hovering rhythm. No sitting surface."
+        ],
+        [
+          "sitLook",
+          "Relaxed airborne rest with curious glances, tiny feet tucked and slow wingbeats."
+        ],
+        [
+          "lounge",
+          "Reclined floating rest in midair, slightly tilted body and soft smile, slow small wing movements."
+        ],
+        [
+          "sleep",
+          "Sleep while floating in midair: closed eyes, tiny feet tucked, wings comfortably open, slow breathing and gentle stabilizing wing motion. No bed, ground or pillow."
+        ],
+        [
+          "yawn",
+          "One-shot airborne yawn: sleepy face, open mouth gradually, full yawn, close mouth and settle in hover. Keep wings airborne throughout."
+        ],
+        [
+          "wake",
+          "One-shot waking in midair: eyes closed, eyes slowly open, stretch broad wings, smile, settle in hover."
+        ]
+      ]
+    },
+    {
+      "id": "joy",
+      "rows": [
+        [
+          "happy",
+          "Three-quarter LEFT view smiling, wings slightly raised, small joyous sway and blinking. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "excited",
+          "Excited open smile, wing tips pumping, rocking from side to side while hovering. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "giggle",
+          "Small giggle with hand at mouth, cheeks raised, eyes narrowing and opening. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "laugh",
+          "Belly laugh with eyes squeezed, open laughing mouth, wing tips on bottom, slight shoulder shakes. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "dance",
+          "In-place dance: lean left, tilt one wing, centre, lean right, tilt opposite wing, centre. Arms swing. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "cheer",
+          "Both wing tips raised cheering, alternate fist pumps, happy open mouth. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ]
+      ]
+    },
+    {
+      "id": "affection",
+      "rows": [
+        [
+          "content",
+          "Calm three-quarter LEFT view content smile, soft eyes and gentle breathing. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "bliss",
+          "Eyes closed in bliss while being petted, rosy cheeks, slight head tilt and wing tips held together. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "wink",
+          "Playful wink cycle: both eyes open, close one eye, hold wink with hand raised, reopen. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "love",
+          "Affectionate smile and heart-shaped eyes, wing tips near cheeks, subtle sway. No floating effects. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "hug",
+          "Hugs one large pink heart to torso, squeezes and relaxes, soft happy eyes. Heart remains consistent. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "shy",
+          "Blushing, head gently lowered, wing tips touch together, glance up then down. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ]
+      ]
+    },
+    {
+      "id": "moods",
+      "rows": [
+        [
+          "smug",
+          "Annoyed grumpy expression, wings crossed, small impatient wing flick. Preserve cute face. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "cry",
+          "Sad crying eyes, small tears on cheeks, wing tips rub eyes then lower; no detached effects. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "confused",
+          "Puzzled face, tilt head slightly left then right, wing tip scratches head. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "pout",
+          "Puffed cheeks and pouting mouth, wing tips on hips, subtle breathing. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "shocked",
+          "Single action: calm, eyes widen, mouth round, wings spring out, brief recoil, hold startled pose. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "surprised",
+          "Round surprised mouth, raised eyebrows and wing tips, blink and recover to starting surprised expression. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ]
+      ]
+    },
+    {
+      "id": "gestures",
+      "rows": [
+        [
+          "thumbsUp",
+          "One wing tip raised in approving thumbs-up-like gesture, happy nod, smiling blink. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "chatty",
+          "Three-quarter LEFT view talking cycle: mouth open and closed, small alternating conversational hand gestures. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "flex",
+          "Both wing tips held up proudly in a flex, little confident chest lift and grin. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "wave",
+          "Three-quarter LEFT view friendly wave, one raised hand sweeps left to right and back, smiling. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "think",
+          "Thoughtful hand at chin, eyes glance up, subtle blink and head tilt. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "idea",
+          "Bright realization, smile opens, one finger-like tiny arm points upward, delighted nod. No bulb or text. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ]
+      ]
+    },
+    {
+      "id": "activities",
+      "rows": [
+        [
+          "gaming",
+          "Hovering three-quarter LEFT, holding a purple game controller as in the original. Eight successive phases of tiny button presses and relaxed facial response; constant controller shape. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "reading",
+          "Hovering three-quarter LEFT with the open dark purple book from the original reference. Eyes track a page, one page begins turning, turns over, settles, resume reading. Eight closely spaced phases, seamless loop. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "working",
+          "Hovering three-quarter LEFT at a small lavender laptop. Eight subtle alternating typing poses and a blink. Same laptop throughout, no logos. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "studying",
+          "Hovering three-quarter LEFT studying an open book with one small closed book underneath, as in the reference. Trace a line with one hand, look down, blink, return. Same books throughout. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "singing",
+          "Holding small microphone, singing mouth changes and light arm sway. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "plushie",
+          "Hovering hugging small soft pink bunny plush, squeeze and release, affectionate blink. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ]
+      ]
+    },
+    {
+      "id": "snacks",
+      "rows": [
+        [
+          "eat",
+          "Three-quarter LEFT view, hold the small cookie from the original reference, gently lift it to the mouth, nibble, chew, lower and return. Eight phases of one closed loop; cookie stays recognisable. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "ramen",
+          "Hovering with ramen bowl, lift noodles with chopsticks, slurp, chew and smile. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "drinking",
+          "Hovering holding bubble tea cup with straw, small sips and content blink. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "snack",
+          "Hovering holding popcorn carton, take kernel, bring to mouth, chew, lower hand. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "peek",
+          "LEFT-facing peeking loop: lean a little to the left, gently lift wing tips near the face, reveal a smile and return. Whole body and broad wings visible, no wall. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "notice",
+          "Alert curious face, head lifts slightly, eyes widen and wing tips lift, return to attentive pose. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ]
+      ]
+    },
+    {
+      "id": "reactions",
+      "rows": [
+        [
+          "click",
+          "Single action: neutral, surprised by poke, slight recoil, happy giggle, settle smiling. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "hit",
+          "Single action: upright, recoil from bump, tilt back with squeezed eyes, recover balance, hold wincing pose. The whole body stays flying in midair, with wings supporting it. Props are held against the chest by the wing tips; no floor, chair or table."
+        ],
+        [
+          "ko",
+          "Fainted on its side with relaxed wings, naturally dazed face and subtle breathing; based on the expanded reference sheet."
+        ],
+        [
+          "recover",
+          "One-shot recovery from the same fainted side pose to the upright open-wing pose."
+        ],
+        [
+          "dizzy",
+          "Airborne with dazed spiral eyes, restrained side-to-side wobble at most 3 degrees, wings stabilize. Tiny adjacent pose changes and smooth loop seam."
+        ],
+        [
+          "drag",
+          "Naturally dangling tilted body with tiny feet hanging and broad wings stabilizing. Runtime supplies drag, throw velocity and spin."
+        ]
+      ]
+    }
+  ],
+  "flightOnly": false,
+  "visualHoverLift": 12
+}

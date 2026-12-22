@@ -1,0 +1,222 @@
+[
+  {
+    "id": "movement",
+    "rows": [
+      [
+        "idle",
+        "Standing front-facing idle loop. Tiny breathing and hair sway; eyes open in frames 1,2,3, partly closed in 4, closed in 5, open in 6. Feet stay planted."
+      ],
+      [
+        "look",
+        "Standing three-quarter view looking LEFT throughout; subtle eye tracking and blinking. Small continuous movement, never turn to face the other direction."
+      ],
+      [
+        "walk",
+        "Full six-phase walking gait toward LEFT in place. Alternating left/right foot contact, passing, opposite contact, with reciprocal arm swing. Head same height except a tiny 2-pixel step bob."
+      ],
+      [
+        "run",
+        "Full six-phase running gait toward LEFT in place, forward lean, alternating stretched and tucked legs, arms pumping. All six drawings form one smooth loop."
+      ]
+    ],
+    "prompt": "Use case: identity-preserve. Asset: production transparent sprite atlas for an existing macOS desktop pet. The supplied flight sheet is the PRIMARY identity/art reference; supplied original sheet is SECONDARY for existing poses only. Preserve the approved character exactly: tiny chibi girl, long pale lavender-white hair with pink shading, oversized dark eyes, small BLACK bow on head, black oversized hoodie dress with pale drawstrings, small black shoes, clean dark outlines, soft pastel cel shading. Draw exactly TWENTY-FOUR separate sprites in an EXACT 6-column by 4-row regular grid on a 1536x1024 landscape canvas: each cell is 256x256. NO extra rows or missing cells. Every row is one six-frame animation played left to right, with very similar adjacent drawings and a smooth wrap from sixth back to first except explicitly non-looping rows. Character head width about 92 pixels in EVERY row/frame; standing total height about 200 pixels, seated/reclining naturally shorter. Same proportions and camera scale everywhere. Each cell's local center line x=128 and ground/foot baseline y=232; for lying sprites their lowest body point is also y=232. All art, including hair and props, stays at least 16 pixels inside cell boundaries. The full head, feet, hands, and props must fit. Keep head position consistent within each loop, movements subtle and physically continuous, not random expression stickers. DO NOT draw grid lines, cell borders, labels, captions, halos, ground shadows, background colors, gradients, particles, sparkles or isolated icons. TRUE transparent alpha background, fully opaque character interiors, crisp anti-aliased silhouettes. Never draw a checkerboard pattern. Row requirements TOP TO BOTTOM:\nROW 1 (idle): Standing front-facing idle loop. Tiny breathing and hair sway; eyes open in frames 1,2,3, partly closed in 4, closed in 5, open in 6. Feet stay planted.\nROW 2 (look): Standing three-quarter view looking LEFT throughout; subtle eye tracking and blinking. Small continuous movement, never turn to face the other direction.\nROW 3 (walk): Full six-phase walking gait toward LEFT in place. Alternating left/right foot contact, passing, opposite contact, with reciprocal arm swing. Head same height except a tiny 2-pixel step bob.\nROW 4 (run): Full six-phase running gait toward LEFT in place, forward lean, alternating stretched and tucked legs, arms pumping. All six drawings form one smooth loop."
+  },
+  {
+    "id": "rest",
+    "rows": [
+      [
+        "sit",
+        "Seated front facing, feet forward, hands in lap, gentle breathing and blink loop. Same seated pose across all frames."
+      ],
+      [
+        "lounge",
+        "Reclining comfortably on her side, awake, cheek propped in a hand, small blink and breathing loop. Same head scale as standing reference, body naturally lower."
+      ],
+      [
+        "sleep",
+        "Lying down on her side with eyes CLOSED, relaxed mouth. Subtle six-phase breathing loop, hair tips moving slightly. No text or Z letters."
+      ],
+      [
+        "yawn",
+        "Seated yawning loop: tired eyes, hand gradually covering an opening mouth, mouth closing again, hand relaxes. Gentle small movements."
+      ]
+    ],
+    "prompt": "Use case: identity-preserve. Asset: production transparent sprite atlas for an existing macOS desktop pet. The supplied flight sheet is the PRIMARY identity/art reference; supplied original sheet is SECONDARY for existing poses only. Preserve the approved character exactly: tiny chibi girl, long pale lavender-white hair with pink shading, oversized dark eyes, small BLACK bow on head, black oversized hoodie dress with pale drawstrings, small black shoes, clean dark outlines, soft pastel cel shading. Draw exactly TWENTY-FOUR separate sprites in an EXACT 6-column by 4-row regular grid on a 1536x1024 landscape canvas: each cell is 256x256. NO extra rows or missing cells. Every row is one six-frame animation played left to right, with very similar adjacent drawings and a smooth wrap from sixth back to first except explicitly non-looping rows. Character head width about 92 pixels in EVERY row/frame; standing total height about 200 pixels, seated/reclining naturally shorter. Same proportions and camera scale everywhere. Each cell's local center line x=128 and ground/foot baseline y=232; for lying sprites their lowest body point is also y=232. All art, including hair and props, stays at least 16 pixels inside cell boundaries. The full head, feet, hands, and props must fit. Keep head position consistent within each loop, movements subtle and physically continuous, not random expression stickers. DO NOT draw grid lines, cell borders, labels, captions, halos, ground shadows, background colors, gradients, particles, sparkles or isolated icons. TRUE transparent alpha background, fully opaque character interiors, crisp anti-aliased silhouettes. Never draw a checkerboard pattern. Row requirements TOP TO BOTTOM:\nROW 1 (sit): Seated front facing, feet forward, hands in lap, gentle breathing and blink loop. Same seated pose across all frames.\nROW 2 (lounge): Reclining comfortably on her side, awake, cheek propped in a hand, small blink and breathing loop. Same head scale as standing reference, body naturally lower.\nROW 3 (sleep): Lying down on her side with eyes CLOSED, relaxed mouth. Subtle six-phase breathing loop, hair tips moving slightly. No text or Z letters.\nROW 4 (yawn): Seated yawning loop: tired eyes, hand gradually covering an opening mouth, mouth closing again, hand relaxes. Gentle small movements."
+  },
+  {
+    "id": "reactions",
+    "rows": [
+      [
+        "click",
+        "Front-facing seated delighted response to a poke: mild smile, slightly bigger smile, eyes squint, tiny hand lift, smile settles. Six closely matching frames."
+      ],
+      [
+        "hit",
+        "A single NON-LOOPING recoil/fall sequence: standing surprised, wince and lean, lose balance, begin falling sideways, almost down, lying on her side. Same character, no injuries or marks."
+      ],
+      [
+        "ko",
+        "Lying on her side dazed, small sleepy blinking and breathing loop; relaxed body, NO stars or special effects attached."
+      ],
+      [
+        "recover",
+        "Single NON-LOOPING get-up sequence, starts lying on her side as row above, lifts head, props herself on elbows, seated, crouches, then stands upright."
+      ]
+    ],
+    "prompt": "Use case: identity-preserve. Asset: production transparent sprite atlas for an existing macOS desktop pet. The supplied flight sheet is the PRIMARY identity/art reference; supplied original sheet is SECONDARY for existing poses only. Preserve the approved character exactly: tiny chibi girl, long pale lavender-white hair with pink shading, oversized dark eyes, small BLACK bow on head, black oversized hoodie dress with pale drawstrings, small black shoes, clean dark outlines, soft pastel cel shading. Draw exactly TWENTY-FOUR separate sprites in an EXACT 6-column by 4-row regular grid on a 1536x1024 landscape canvas: each cell is 256x256. NO extra rows or missing cells. Every row is one six-frame animation played left to right, with very similar adjacent drawings and a smooth wrap from sixth back to first except explicitly non-looping rows. Character head width about 92 pixels in EVERY row/frame; standing total height about 200 pixels, seated/reclining naturally shorter. Same proportions and camera scale everywhere. Each cell's local center line x=128 and ground/foot baseline y=232; for lying sprites their lowest body point is also y=232. All art, including hair and props, stays at least 16 pixels inside cell boundaries. The full head, feet, hands, and props must fit. Keep head position consistent within each loop, movements subtle and physically continuous, not random expression stickers. DO NOT draw grid lines, cell borders, labels, captions, halos, ground shadows, background colors, gradients, particles, sparkles or isolated icons. TRUE transparent alpha background, fully opaque character interiors, crisp anti-aliased silhouettes. Never draw a checkerboard pattern. Row requirements TOP TO BOTTOM:\nROW 1 (click): Front-facing seated delighted response to a poke: mild smile, slightly bigger smile, eyes squint, tiny hand lift, smile settles. Six closely matching frames.\nROW 2 (hit): A single NON-LOOPING recoil/fall sequence: standing surprised, wince and lean, lose balance, begin falling sideways, almost down, lying on her side. Same character, no injuries or marks.\nROW 3 (ko): Lying on her side dazed, small sleepy blinking and breathing loop; relaxed body, NO stars or special effects attached.\nROW 4 (recover): Single NON-LOOPING get-up sequence, starts lying on her side as row above, lifts head, props herself on elbows, seated, crouches, then stands upright."
+  },
+  {
+    "id": "friendly",
+    "rows": [
+      [
+        "happy",
+        "Front-facing seated happy smile, eyes gently blinking; hands together in lap; slight breathing across six frames."
+      ],
+      [
+        "excited",
+        "Standing front-facing excited with hands raised just below cheeks, small cheerful bouncing loop; maintain same face and body proportions."
+      ],
+      [
+        "content",
+        "Seated front-facing blissful closed-eye smile, hands together near heart; tiny hair sway and breathing loop."
+      ],
+      [
+        "laugh",
+        "Seated front-facing giggling, one hand by mouth, tiny shoulder rise and mouth/eyes changing smoothly. Six matching stages of one laugh loop."
+      ]
+    ],
+    "prompt": "Use case: identity-preserve. Asset: production transparent sprite atlas for an existing macOS desktop pet. The supplied flight sheet is the PRIMARY identity/art reference; supplied original sheet is SECONDARY for existing poses only. Preserve the approved character exactly: tiny chibi girl, long pale lavender-white hair with pink shading, oversized dark eyes, small BLACK bow on head, black oversized hoodie dress with pale drawstrings, small black shoes, clean dark outlines, soft pastel cel shading. Draw exactly TWENTY-FOUR separate sprites in an EXACT 6-column by 4-row regular grid on a 1536x1024 landscape canvas: each cell is 256x256. NO extra rows or missing cells. Every row is one six-frame animation played left to right, with very similar adjacent drawings and a smooth wrap from sixth back to first except explicitly non-looping rows. Character head width about 92 pixels in EVERY row/frame; standing total height about 200 pixels, seated/reclining naturally shorter. Same proportions and camera scale everywhere. Each cell's local center line x=128 and ground/foot baseline y=232; for lying sprites their lowest body point is also y=232. All art, including hair and props, stays at least 16 pixels inside cell boundaries. The full head, feet, hands, and props must fit. Keep head position consistent within each loop, movements subtle and physically continuous, not random expression stickers. DO NOT draw grid lines, cell borders, labels, captions, halos, ground shadows, background colors, gradients, particles, sparkles or isolated icons. TRUE transparent alpha background, fully opaque character interiors, crisp anti-aliased silhouettes. Never draw a checkerboard pattern. Row requirements TOP TO BOTTOM:\nROW 1 (happy): Front-facing seated happy smile, eyes gently blinking; hands together in lap; slight breathing across six frames.\nROW 2 (excited): Standing front-facing excited with hands raised just below cheeks, small cheerful bouncing loop; maintain same face and body proportions.\nROW 3 (content): Seated front-facing blissful closed-eye smile, hands together near heart; tiny hair sway and breathing loop.\nROW 4 (laugh): Seated front-facing giggling, one hand by mouth, tiny shoulder rise and mouth/eyes changing smoothly. Six matching stages of one laugh loop."
+  },
+  {
+    "id": "feelings",
+    "rows": [
+      [
+        "cry",
+        "Seated front-facing sad with a few small tears on cheeks, gentle sniffle loop, hands rubbing eyes then lowering subtly. No detached effects."
+      ],
+      [
+        "pout",
+        "Seated front-facing pouting, arms crossed, cheeks slightly puffed, small blink and head-tilt loop."
+      ],
+      [
+        "shy",
+        "Seated front-facing shy blushing smile, hands together near chest, eyes lower slightly and lift in a small looping motion."
+      ],
+      [
+        "confused",
+        "Seated front-facing puzzled, one hand near chin, small head-tilt and eye movement loop. No question marks."
+      ]
+    ],
+    "prompt": "Use case: identity-preserve. Asset: production transparent sprite atlas for an existing macOS desktop pet. The supplied flight sheet is the PRIMARY identity/art reference; supplied original sheet is SECONDARY for existing poses only. Preserve the approved character exactly: tiny chibi girl, long pale lavender-white hair with pink shading, oversized dark eyes, small BLACK bow on head, black oversized hoodie dress with pale drawstrings, small black shoes, clean dark outlines, soft pastel cel shading. Draw exactly TWENTY-FOUR separate sprites in an EXACT 6-column by 4-row regular grid on a 1536x1024 landscape canvas: each cell is 256x256. NO extra rows or missing cells. Every row is one six-frame animation played left to right, with very similar adjacent drawings and a smooth wrap from sixth back to first except explicitly non-looping rows. Character head width about 92 pixels in EVERY row/frame; standing total height about 200 pixels, seated/reclining naturally shorter. Same proportions and camera scale everywhere. Each cell's local center line x=128 and ground/foot baseline y=232; for lying sprites their lowest body point is also y=232. All art, including hair and props, stays at least 16 pixels inside cell boundaries. The full head, feet, hands, and props must fit. Keep head position consistent within each loop, movements subtle and physically continuous, not random expression stickers. DO NOT draw grid lines, cell borders, labels, captions, halos, ground shadows, background colors, gradients, particles, sparkles or isolated icons. TRUE transparent alpha background, fully opaque character interiors, crisp anti-aliased silhouettes. Never draw a checkerboard pattern. Row requirements TOP TO BOTTOM:\nROW 1 (cry): Seated front-facing sad with a few small tears on cheeks, gentle sniffle loop, hands rubbing eyes then lowering subtly. No detached effects.\nROW 2 (pout): Seated front-facing pouting, arms crossed, cheeks slightly puffed, small blink and head-tilt loop.\nROW 3 (shy): Seated front-facing shy blushing smile, hands together near chest, eyes lower slightly and lift in a small looping motion.\nROW 4 (confused): Seated front-facing puzzled, one hand near chin, small head-tilt and eye movement loop. No question marks."
+  },
+  {
+    "id": "gestures",
+    "rows": [
+      [
+        "dance",
+        "Standing front-facing six-phase cute side-to-side dance loop with small reciprocal arm swings and leg steps. Frames 1 and 6 should join naturally."
+      ],
+      [
+        "wave",
+        "Standing front-facing waving loop with right hand lifted, forearm swings subtly back and forth while body stays centered."
+      ],
+      [
+        "thumbsUp",
+        "Standing front-facing giving a thumbs-up, small approving nod and blink loop."
+      ],
+      [
+        "flex",
+        "Standing front-facing playful one-arm bicep flex with a proud smile; gentle shoulder and blink loop."
+      ]
+    ],
+    "prompt": "Use case: identity-preserve. Asset: production transparent sprite atlas for an existing macOS desktop pet. The supplied flight sheet is the PRIMARY identity/art reference; supplied original sheet is SECONDARY for existing poses only. Preserve the approved character exactly: tiny chibi girl, long pale lavender-white hair with pink shading, oversized dark eyes, small BLACK bow on head, black oversized hoodie dress with pale drawstrings, small black shoes, clean dark outlines, soft pastel cel shading. Draw exactly TWENTY-FOUR separate sprites in an EXACT 6-column by 4-row regular grid on a 1536x1024 landscape canvas: each cell is 256x256. NO extra rows or missing cells. Every row is one six-frame animation played left to right, with very similar adjacent drawings and a smooth wrap from sixth back to first except explicitly non-looping rows. Character head width about 92 pixels in EVERY row/frame; standing total height about 200 pixels, seated/reclining naturally shorter. Same proportions and camera scale everywhere. Each cell's local center line x=128 and ground/foot baseline y=232; for lying sprites their lowest body point is also y=232. All art, including hair and props, stays at least 16 pixels inside cell boundaries. The full head, feet, hands, and props must fit. Keep head position consistent within each loop, movements subtle and physically continuous, not random expression stickers. DO NOT draw grid lines, cell borders, labels, captions, halos, ground shadows, background colors, gradients, particles, sparkles or isolated icons. TRUE transparent alpha background, fully opaque character interiors, crisp anti-aliased silhouettes. Never draw a checkerboard pattern. Row requirements TOP TO BOTTOM:\nROW 1 (dance): Standing front-facing six-phase cute side-to-side dance loop with small reciprocal arm swings and leg steps. Frames 1 and 6 should join naturally.\nROW 2 (wave): Standing front-facing waving loop with right hand lifted, forearm swings subtly back and forth while body stays centered.\nROW 3 (thumbsUp): Standing front-facing giving a thumbs-up, small approving nod and blink loop.\nROW 4 (flex): Standing front-facing playful one-arm bicep flex with a proud smile; gentle shoulder and blink loop."
+  },
+  {
+    "id": "air-and-thinking",
+    "rows": [
+      [
+        "jump",
+        "One NON-LOOPING six-frame jump sequence in place: frame1 crouched anticipation, frame2 pushing off, frame3 upward stretched, frame4 tucked at apex, frame5 descending legs extended, frame6 soft landing crouch. No ground drawing. Head scale stays fixed."
+      ],
+      [
+        "drag",
+        "Front-facing airborne startled pose, legs dangling and arms slightly raised, six-phase gentle leg/hair flutter loop. No hand holding her, no ropes."
+      ],
+      [
+        "think",
+        "Seated front-facing thoughtful hand at chin, gentle thinking/blinking loop, tiny small head tilt, no symbols."
+      ],
+      [
+        "peek",
+        "Standing three-quarter facing LEFT, leaning slightly forward as if peeking from behind something; fully visible body and hair, NO wall, NO clipped body. Subtle curious blink loop."
+      ]
+    ],
+    "prompt": "Use case: identity-preserve. Asset: production transparent sprite atlas for an existing macOS desktop pet. The supplied flight sheet is the PRIMARY identity/art reference; supplied original sheet is SECONDARY for existing poses only. Preserve the approved character exactly: tiny chibi girl, long pale lavender-white hair with pink shading, oversized dark eyes, small BLACK bow on head, black oversized hoodie dress with pale drawstrings, small black shoes, clean dark outlines, soft pastel cel shading. Draw exactly TWENTY-FOUR separate sprites in an EXACT 6-column by 4-row regular grid on a 1536x1024 landscape canvas: each cell is 256x256. NO extra rows or missing cells. Every row is one six-frame animation played left to right, with very similar adjacent drawings and a smooth wrap from sixth back to first except explicitly non-looping rows. Character head width about 92 pixels in EVERY row/frame; standing total height about 200 pixels, seated/reclining naturally shorter. Same proportions and camera scale everywhere. Each cell's local center line x=128 and ground/foot baseline y=232; for lying sprites their lowest body point is also y=232. All art, including hair and props, stays at least 16 pixels inside cell boundaries. The full head, feet, hands, and props must fit. Keep head position consistent within each loop, movements subtle and physically continuous, not random expression stickers. DO NOT draw grid lines, cell borders, labels, captions, halos, ground shadows, background colors, gradients, particles, sparkles or isolated icons. TRUE transparent alpha background, fully opaque character interiors, crisp anti-aliased silhouettes. Never draw a checkerboard pattern. Row requirements TOP TO BOTTOM:\nROW 1 (jump): One NON-LOOPING six-frame jump sequence in place: frame1 crouched anticipation, frame2 pushing off, frame3 upward stretched, frame4 tucked at apex, frame5 descending legs extended, frame6 soft landing crouch. No ground drawing. Head scale stays fixed.\nROW 2 (drag): Front-facing airborne startled pose, legs dangling and arms slightly raised, six-phase gentle leg/hair flutter loop. No hand holding her, no ropes.\nROW 3 (think): Seated front-facing thoughtful hand at chin, gentle thinking/blinking loop, tiny small head tilt, no symbols.\nROW 4 (peek): Standing three-quarter facing LEFT, leaning slightly forward as if peeking from behind something; fully visible body and hair, NO wall, NO clipped body. Subtle curious blink loop."
+  },
+  {
+    "id": "affection",
+    "rows": [
+      [
+        "hug",
+        "Seated front-facing holding a large pink heart close to chest; six-phase gentle squeeze and breathing loop. Same heart size and placement in every frame."
+      ],
+      [
+        "plushie",
+        "Seated front-facing cuddling a small white bunny plush with pink ears; gentle squeeze and blink loop, consistent plush design."
+      ],
+      [
+        "cheer",
+        "Standing front-facing cheering with both hands lifted near shoulders, small rhythmic upbeat arm movement loop."
+      ],
+      [
+        "singing",
+        "Seated front-facing holding a small dark microphone near her mouth, gentle singing mouth changes and head sway. No music-note symbols."
+      ]
+    ],
+    "prompt": "Use case: identity-preserve. Asset: production transparent sprite atlas for an existing macOS desktop pet. The supplied flight sheet is the PRIMARY identity/art reference; supplied original sheet is SECONDARY for existing poses only. Preserve the approved character exactly: tiny chibi girl, long pale lavender-white hair with pink shading, oversized dark eyes, small BLACK bow on head, black oversized hoodie dress with pale drawstrings, small black shoes, clean dark outlines, soft pastel cel shading. Draw exactly TWENTY-FOUR separate sprites in an EXACT 6-column by 4-row regular grid on a 1536x1024 landscape canvas: each cell is 256x256. NO extra rows or missing cells. Every row is one six-frame animation played left to right, with very similar adjacent drawings and a smooth wrap from sixth back to first except explicitly non-looping rows. Character head width about 92 pixels in EVERY row/frame; standing total height about 200 pixels, seated/reclining naturally shorter. Same proportions and camera scale everywhere. Each cell's local center line x=128 and ground/foot baseline y=232; for lying sprites their lowest body point is also y=232. All art, including hair and props, stays at least 16 pixels inside cell boundaries. The full head, feet, hands, and props must fit. Keep head position consistent within each loop, movements subtle and physically continuous, not random expression stickers. DO NOT draw grid lines, cell borders, labels, captions, halos, ground shadows, background colors, gradients, particles, sparkles or isolated icons. TRUE transparent alpha background, fully opaque character interiors, crisp anti-aliased silhouettes. Never draw a checkerboard pattern. Row requirements TOP TO BOTTOM:\nROW 1 (hug): Seated front-facing holding a large pink heart close to chest; six-phase gentle squeeze and breathing loop. Same heart size and placement in every frame.\nROW 2 (plushie): Seated front-facing cuddling a small white bunny plush with pink ears; gentle squeeze and blink loop, consistent plush design.\nROW 3 (cheer): Standing front-facing cheering with both hands lifted near shoulders, small rhythmic upbeat arm movement loop.\nROW 4 (singing): Seated front-facing holding a small dark microphone near her mouth, gentle singing mouth changes and head sway. No music-note symbols."
+  },
+  {
+    "id": "activities",
+    "rows": [
+      [
+        "gaming",
+        "Seated front-facing holding a small dark game controller with BOTH hands, subtle thumb movements, blink, gentle concentration loop."
+      ],
+      [
+        "reading",
+        "Seated front-facing reading an open blue book, tiny eye movement and one subtle page movement, book stays same size and place."
+      ],
+      [
+        "working",
+        "Seated front-facing behind a small open silver laptop on her lap, subtle typing and blink loop. NO logos, NO text, laptop stays same position."
+      ],
+      [
+        "studying",
+        "Seated front-facing with open notebook on lap and pencil in right hand, subtle writing and thinking loop, no legible writing."
+      ]
+    ],
+    "prompt": "Use case: identity-preserve. Asset: production transparent sprite atlas for an existing macOS desktop pet. The supplied flight sheet is the PRIMARY identity/art reference; supplied original sheet is SECONDARY for existing poses only. Preserve the approved character exactly: tiny chibi girl, long pale lavender-white hair with pink shading, oversized dark eyes, small BLACK bow on head, black oversized hoodie dress with pale drawstrings, small black shoes, clean dark outlines, soft pastel cel shading. Draw exactly TWENTY-FOUR separate sprites in an EXACT 6-column by 4-row regular grid on a 1536x1024 landscape canvas: each cell is 256x256. NO extra rows or missing cells. Every row is one six-frame animation played left to right, with very similar adjacent drawings and a smooth wrap from sixth back to first except explicitly non-looping rows. Character head width about 92 pixels in EVERY row/frame; standing total height about 200 pixels, seated/reclining naturally shorter. Same proportions and camera scale everywhere. Each cell's local center line x=128 and ground/foot baseline y=232; for lying sprites their lowest body point is also y=232. All art, including hair and props, stays at least 16 pixels inside cell boundaries. The full head, feet, hands, and props must fit. Keep head position consistent within each loop, movements subtle and physically continuous, not random expression stickers. DO NOT draw grid lines, cell borders, labels, captions, halos, ground shadows, background colors, gradients, particles, sparkles or isolated icons. TRUE transparent alpha background, fully opaque character interiors, crisp anti-aliased silhouettes. Never draw a checkerboard pattern. Row requirements TOP TO BOTTOM:\nROW 1 (gaming): Seated front-facing holding a small dark game controller with BOTH hands, subtle thumb movements, blink, gentle concentration loop.\nROW 2 (reading): Seated front-facing reading an open blue book, tiny eye movement and one subtle page movement, book stays same size and place.\nROW 3 (working): Seated front-facing behind a small open silver laptop on her lap, subtle typing and blink loop. NO logos, NO text, laptop stays same position.\nROW 4 (studying): Seated front-facing with open notebook on lap and pencil in right hand, subtle writing and thinking loop, no legible writing."
+  },
+  {
+    "id": "snacks",
+    "rows": [
+      [
+        "ramen",
+        "Seated front-facing holding a small ramen bowl and chopsticks, six-step tiny noodle lift/slurp loop, bowl remains at same height."
+      ],
+      [
+        "drinking",
+        "Seated front-facing holding a bubble tea cup with pink lid and a straw, tiny sipping motion and blink loop, cup shape stays identical."
+      ],
+      [
+        "snack",
+        "Seated front-facing holding a small striped popcorn tub and one kernel near mouth; small eating loop."
+      ],
+      [
+        "wink",
+        "Seated front-facing friendly wink loop: open eyes, one eyelid lowers, wink, wink held, eyelid lifts, both eyes open. Tiny smile and hand pose remain stable."
+      ]
+    ],
+    "prompt": "Use case: identity-preserve. Asset: production transparent sprite atlas for an existing macOS desktop pet. The supplied flight sheet is the PRIMARY identity/art reference; supplied original sheet is SECONDARY for existing poses only. Preserve the approved character exactly: tiny chibi girl, long pale lavender-white hair with pink shading, oversized dark eyes, small BLACK bow on head, black oversized hoodie dress with pale drawstrings, small black shoes, clean dark outlines, soft pastel cel shading. Draw exactly TWENTY-FOUR separate sprites in an EXACT 6-column by 4-row regular grid on a 1536x1024 landscape canvas: each cell is 256x256. NO extra rows or missing cells. Every row is one six-frame animation played left to right, with very similar adjacent drawings and a smooth wrap from sixth back to first except explicitly non-looping rows. Character head width about 92 pixels in EVERY row/frame; standing total height about 200 pixels, seated/reclining naturally shorter. Same proportions and camera scale everywhere. Each cell's local center line x=128 and ground/foot baseline y=232; for lying sprites their lowest body point is also y=232. All art, including hair and props, stays at least 16 pixels inside cell boundaries. The full head, feet, hands, and props must fit. Keep head position consistent within each loop, movements subtle and physically continuous, not random expression stickers. DO NOT draw grid lines, cell borders, labels, captions, halos, ground shadows, background colors, gradients, particles, sparkles or isolated icons. TRUE transparent alpha background, fully opaque character interiors, crisp anti-aliased silhouettes. Never draw a checkerboard pattern. Row requirements TOP TO BOTTOM:\nROW 1 (ramen): Seated front-facing holding a small ramen bowl and chopsticks, six-step tiny noodle lift/slurp loop, bowl remains at same height.\nROW 2 (drinking): Seated front-facing holding a bubble tea cup with pink lid and a straw, tiny sipping motion and blink loop, cup shape stays identical.\nROW 3 (snack): Seated front-facing holding a small striped popcorn tub and one kernel near mouth; small eating loop.\nROW 4 (wink): Seated front-facing friendly wink loop: open eyes, one eyelid lowers, wink, wink held, eyelid lifts, both eyes open. Tiny smile and hand pose remain stable."
+  }
+]

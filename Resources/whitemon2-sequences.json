@@ -1,0 +1,359 @@
+{
+  "columns": 8,
+  "rowsPerAtlas": 6,
+  "frameRates": {
+    "idle": 6,
+    "look": 6,
+    "lookSide": 6,
+    "walk": 12,
+    "run": 18,
+    "climb": 12,
+    "jumpUp": 24,
+    "jumpDown": 24,
+    "land": 32,
+    "fall": 10,
+    "fly": 12,
+    "hover": 8,
+    "sit": 6,
+    "sitLook": 6,
+    "lounge": 4,
+    "sleep": 4,
+    "yawn": 6,
+    "wake": 8,
+    "happy": 8,
+    "excited": 12,
+    "giggle": 12,
+    "laugh": 12,
+    "dance": 12,
+    "cheer": 12,
+    "content": 6,
+    "bliss": 6,
+    "wink": 8,
+    "love": 6,
+    "hug": 6,
+    "shy": 6,
+    "smug": 6,
+    "cry": 6,
+    "confused": 6,
+    "pout": 6,
+    "shocked": 12,
+    "surprised": 8,
+    "thumbsUp": 8,
+    "chatty": 10,
+    "flex": 8,
+    "wave": 10,
+    "think": 6,
+    "idea": 8,
+    "gaming": 10,
+    "reading": 6,
+    "working": 10,
+    "studying": 8,
+    "singing": 8,
+    "plushie": 6,
+    "eat": 8,
+    "ramen": 8,
+    "drinking": 6,
+    "snack": 8,
+    "peek": 6,
+    "notice": 8,
+    "click": 12,
+    "hit": 16,
+    "ko": 4,
+    "recover": 8,
+    "dizzy": 8,
+    "drag": 8
+  },
+  "rowCropOffsets": {},
+  "atlases": [
+    {
+      "id": "movement",
+      "rows": [
+        [
+          "idle",
+          "Gentle breath and soft blink: eyes open, half close, closed briefly, reopen smoothly. Feet planted, relaxed tiny arms. Same three-quarter left view and slender proportions throughout."
+        ],
+        [
+          "look",
+          "Eyes glance left then nearer center, subtle curious head tilt and return, no turn to back or other viewpoint."
+        ],
+        [
+          "lookSide",
+          "Full LEFT PROFILE throughout, small curious eye glance and tiny hand lift then lower. Same profile in every frame."
+        ],
+        [
+          "walk",
+          "LEFT-facing walking IN PLACE: contact, down, passing, up, opposite contact, down, passing, up. Alternate the feet and counter-swing small arms. Small even bob, stable head, keep small back wings."
+        ],
+        [
+          "run",
+          "LEFT-facing sustained dash: constant low forward lean, crown spikes and small wings swept back, tiny arms tucked, eight rapid alternating strides with low airborne passing phases. Same slender character and markings. No speed trails or detached effects."
+        ],
+        [
+          "climb",
+          "LEFT-facing upright climbing in place, alternate small hand reaches and opposite knee lifts in eight gentle phases. Small wings folded. No wall drawn, no turning."
+        ]
+      ]
+    },
+    {
+      "id": "air",
+      "rows": [
+        [
+          "jumpUp",
+          "LEFT-facing one-shot: anticipation crouch, deeper crouch, push off, extend legs, lightly open existing wings, gradually tuck feet towards the apex. Eight closely spaced steps. Body position stays registered; physics supplies travel."
+        ],
+        [
+          "jumpDown",
+          "LEFT-facing one-shot: airborne, slowly unfold legs, lower feet, arms brace, approach ready-to-land pose. Eight gradual changes, body position stays registered."
+        ],
+        [
+          "land",
+          "LEFT-facing one-shot: feet touch, knees bend, torso compresses slightly, rebound, progressively settle into the normal upright pose. Stable floor baseline and recognisable neck throughout."
+        ],
+        [
+          "fall",
+          "Three-quarter LEFT view falling loop: startled expression, arms flail gently, dangling feet. Stable body centre."
+        ],
+        [
+          "fly",
+          "LEFT-facing flight loop. Same small wings as the current reference; eight gentle wingbeat phases through lift, downstroke and recovery. Neck angled slightly forward, cheerful face, tiny feet tucked. Keep torso centre fixed in the cell. No new feathers, oversized wings, speed marks or background."
+        ],
+        [
+          "hover",
+          "LEFT-facing hovering loop with the same small wings gently beating over eight phases, calmer than flying. Relaxed smile and subtle blink, tiny feet tucked. Same wing size and model as fly; stable body centre."
+        ]
+      ]
+    },
+    {
+      "id": "rest",
+      "rows": [
+        [
+          "sit",
+          "Three-quarter LEFT view seated on bottom, feet out, relaxed blinking and breathing."
+        ],
+        [
+          "sitLook",
+          "Seated on bottom, feet out, curious slight head turns and eye tracking."
+        ],
+        [
+          "lounge",
+          "Reclining comfortably on side, head rests on one tiny arm, sleepy blinking. Whole body fits cell."
+        ],
+        [
+          "sleep",
+          "Curled on side with closed eyes, peaceful slow breathing; no pillow or text."
+        ],
+        [
+          "yawn",
+          "Single action: droopy eyes, mouth opens, full yawn and stretch, close mouth, relax."
+        ],
+        [
+          "wake",
+          "Single action: sleeping curled on side, eyes open, prop up, sit, stretch arms, stand awake."
+        ]
+      ]
+    },
+    {
+      "id": "joy",
+      "rows": [
+        [
+          "happy",
+          "Three-quarter LEFT view smiling, arms slightly raised, small joyous sway and blinking."
+        ],
+        [
+          "excited",
+          "Excited open smile, tiny arms pumping, rocking from foot to foot."
+        ],
+        [
+          "giggle",
+          "Small giggle with hand at mouth, cheeks raised, eyes narrowing and opening."
+        ],
+        [
+          "laugh",
+          "Belly laugh with eyes squeezed, open laughing mouth, hands on bottom, slight shoulder shakes."
+        ],
+        [
+          "dance",
+          "In-place dance: lean left, lift one foot, centre, lean right, lift opposite foot, centre. Arms swing."
+        ],
+        [
+          "cheer",
+          "Both hands raised cheering, alternate fist pumps, happy open mouth."
+        ]
+      ]
+    },
+    {
+      "id": "affection",
+      "rows": [
+        [
+          "content",
+          "Calm three-quarter LEFT view content smile, soft eyes and gentle breathing."
+        ],
+        [
+          "bliss",
+          "Eyes closed in bliss while being petted, rosy cheeks, slight head tilt and tiny hands held together."
+        ],
+        [
+          "wink",
+          "Playful wink cycle: both eyes open, close one eye, hold wink with hand raised, reopen."
+        ],
+        [
+          "love",
+          "Affectionate smile and heart-shaped eyes, hands near cheeks, subtle sway. No floating effects."
+        ],
+        [
+          "hug",
+          "Hugs one large pink heart to torso, squeezes and relaxes, soft happy eyes. Heart remains consistent."
+        ],
+        [
+          "shy",
+          "Blushing, head gently lowered, hands touch together, glance up then down."
+        ]
+      ]
+    },
+    {
+      "id": "moods",
+      "rows": [
+        [
+          "smug",
+          "Annoyed grumpy expression, arms crossed, small impatient foot tap. Preserve cute face."
+        ],
+        [
+          "cry",
+          "Sad crying eyes, small tears on cheeks, hands rub eyes then lower; no detached effects."
+        ],
+        [
+          "confused",
+          "Puzzled face, tilt head slightly left then right, tiny hand scratches head."
+        ],
+        [
+          "pout",
+          "Puffed cheeks and pouting mouth, hands on hips, subtle breathing."
+        ],
+        [
+          "shocked",
+          "Single action: calm, eyes widen, mouth round, arms spring out, brief recoil, hold startled pose."
+        ],
+        [
+          "surprised",
+          "Round surprised mouth, raised eyebrows and hands, blink and recover to starting surprised expression."
+        ]
+      ]
+    },
+    {
+      "id": "gestures",
+      "rows": [
+        [
+          "thumbsUp",
+          "One tiny hand raised in approving thumbs-up-like gesture, happy nod, smiling blink."
+        ],
+        [
+          "chatty",
+          "Three-quarter LEFT view talking cycle: mouth open and closed, small alternating conversational hand gestures."
+        ],
+        [
+          "flex",
+          "Both tiny arms held up proudly in a flex, little confident chest lift and grin."
+        ],
+        [
+          "wave",
+          "Three-quarter LEFT view friendly wave, one raised hand sweeps left to right and back, smiling."
+        ],
+        [
+          "think",
+          "Thoughtful hand at chin, eyes glance up, subtle blink and head tilt."
+        ],
+        [
+          "idea",
+          "Bright realization, smile opens, one finger-like tiny arm points upward, delighted nod. No bulb or text."
+        ]
+      ]
+    },
+    {
+      "id": "activities",
+      "rows": [
+        [
+          "gaming",
+          "Seated three-quarter LEFT, holding a purple game controller as in the original. Eight successive phases of tiny button presses and relaxed facial response; constant controller shape."
+        ],
+        [
+          "reading",
+          "Seated three-quarter LEFT with the open dark purple book from the original reference. Eyes track a page, one page begins turning, turns over, settles, resume reading. Eight closely spaced phases, seamless loop."
+        ],
+        [
+          "working",
+          "Seated three-quarter LEFT at a small lavender laptop. Eight subtle alternating typing poses and a blink. Same laptop throughout, no logos."
+        ],
+        [
+          "studying",
+          "Seated three-quarter LEFT studying an open book with one small closed book underneath, as in the reference. Trace a line with one hand, look down, blink, return. Same books throughout."
+        ],
+        [
+          "singing",
+          "Holding small microphone, singing mouth changes and light arm sway."
+        ],
+        [
+          "plushie",
+          "Seated hugging small soft pink bunny plush, squeeze and release, affectionate blink."
+        ]
+      ]
+    },
+    {
+      "id": "snacks",
+      "rows": [
+        [
+          "eat",
+          "Three-quarter LEFT view, hold the small cookie from the original reference, gently lift it to the mouth, nibble, chew, lower and return. Eight phases of one closed loop; cookie stays recognisable."
+        ],
+        [
+          "ramen",
+          "Seated with ramen bowl, lift noodles with chopsticks, slurp, chew and smile."
+        ],
+        [
+          "drinking",
+          "Seated holding bubble tea cup with straw, small sips and content blink."
+        ],
+        [
+          "snack",
+          "Seated holding popcorn carton, take kernel, bring to mouth, chew, lower hand."
+        ],
+        [
+          "peek",
+          "LEFT-facing peeking loop: lean a little to the left, gently lift hands near the face, reveal a smile and return. Whole body and small wings visible, no wall."
+        ],
+        [
+          "notice",
+          "Alert curious face, head lifts slightly, eyes widen and tiny arms lift, return to attentive pose."
+        ]
+      ]
+    },
+    {
+      "id": "reactions",
+      "rows": [
+        [
+          "click",
+          "Single action: neutral, surprised by poke, slight recoil, happy giggle, settle smiling."
+        ],
+        [
+          "hit",
+          "Single action: upright, recoil from bump, tilt back with squeezed eyes, recover balance, hold wincing pose."
+        ],
+        [
+          "ko",
+          "Lying on its side in the same proportions as the supplied sleeping pose, eyes closed and dazed, very gentle breathing. Entire head spikes, small wings and feet remain at least 24 pixels inside every cell; generous clear space below the body."
+        ],
+        [
+          "recover",
+          "Single action, three-quarter LEFT: lying on side, open eyes, place hand down, prop upper body up, draw knees in, rise through crouch, stand, settle upright. Eight small progressive poses, stable body scale and grounded feet."
+        ],
+        [
+          "dizzy",
+          "Upright with dazed spiral eyes, wobble head gently left and right, hands reach out for balance."
+        ],
+        [
+          "drag",
+          "Held aloft by invisible hand: torso upright, arms lifted and feet dangling, small worried flail. No hand drawn."
+        ]
+      ]
+    }
+  ]
+}

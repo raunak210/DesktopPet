@@ -1,0 +1,10 @@
+# Flying animation artwork
+
+Asset: `sheet-flight.png` (1536 × 1024, eight RGBA frames in a 4 × 2 grid).
+Created with the built-in image-generation tool, using `sheet-main.png` as the character reference.
+The original two sheets are unchanged. Crop rectangles, scale and fixed anchor are in `pet.json`.
+Transparent source pixels can contain dark RGB values; preserve their alpha when displaying or exporting.
+
+Generation prompt:
+
+> Use case: identity-preserve. Asset type: production animation sprite sheet for this existing desktop pet. Reference image shows the EXACT character and art style to preserve: tiny chibi girl, long pale lavender-white hair with pink shading, large dark eyes, small black bow on top, black oversized dress/hoodie with pale drawstrings, black shoes, bold fine dark outlines. Primary request: create ONLY EIGHT nearly identical sequential frames of her flying toward the LEFT, arranged in an exact 4-column by 2-row regular grid, read left to right then next row. Landscape canvas 1536 by 1024 if supported. Each cell equal 384 by 512 pixels; no visible grid or labels. Match the first flying pose near the upper right of the reference: horizontal diagonal body, head on left, flowing hair trailing right, tiny hands forward and legs behind. Keep her recognizable face, costume, head size, body angle, and proportions identical across all eight frames. Each sprite approximately 280 pixels wide and 240 pixels high, centered at the same local point in each cell, with generous empty transparent padding. Head and body stay at same position and scale in every frame. Only VERY small smooth cyclic changes in flowing hair tips, dress hem and feet, evenly spaced phases of a gentle sine wave so frame 8 returns naturally to frame 1. No pose changes, no turning, no vertical shift of the head, no new wings. No halo, no floating sparkles, no motion streaks, no captions, no text, no shadows, no background colors, no checkerboard pattern. Actual transparent alpha background. Keep face and hair interiors fully opaque. Crisp clean readable sprites.

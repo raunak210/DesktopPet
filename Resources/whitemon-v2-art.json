@@ -1,0 +1,229 @@
+{
+  "version": 2,
+  "method": "built-in image generation",
+  "columns": 8,
+  "rows": 6,
+  "uniqueDrawings": 480,
+  "atlases": [
+    {
+      "id": "movement",
+      "file": "whitemon-movement-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actions": [
+        "idle",
+        "look",
+        "lookSide",
+        "walk",
+        "run",
+        "climb"
+      ]
+    },
+    {
+      "id": "air",
+      "file": "whitemon-air-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actions": [
+        "jumpUp",
+        "jumpDown",
+        "land",
+        "fall",
+        "fly",
+        "hover"
+      ]
+    },
+    {
+      "id": "rest",
+      "file": "whitemon-rest-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actions": [
+        "sit",
+        "sitLook",
+        "lounge",
+        "sleep",
+        "yawn",
+        "wake"
+      ]
+    },
+    {
+      "id": "joy",
+      "file": "whitemon-joy-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actions": [
+        "happy",
+        "excited",
+        "giggle",
+        "laugh",
+        "dance",
+        "cheer"
+      ]
+    },
+    {
+      "id": "affection",
+      "file": "whitemon-affection-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actions": [
+        "content",
+        "bliss",
+        "wink",
+        "love",
+        "hug",
+        "shy"
+      ]
+    },
+    {
+      "id": "moods",
+      "file": "whitemon-moods-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actions": [
+        "smug",
+        "cry",
+        "confused",
+        "pout",
+        "shocked",
+        "surprised"
+      ]
+    },
+    {
+      "id": "gestures",
+      "file": "whitemon-gestures-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actions": [
+        "thumbsUp",
+        "chatty",
+        "flex",
+        "wave",
+        "think",
+        "idea"
+      ]
+    },
+    {
+      "id": "activities",
+      "file": "whitemon-activities-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actions": [
+        "gaming",
+        "reading",
+        "working",
+        "studying",
+        "singing",
+        "plushie"
+      ]
+    },
+    {
+      "id": "snacks",
+      "file": "whitemon-snacks-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actions": [
+        "eat",
+        "ramen",
+        "drinking",
+        "snack",
+        "peek",
+        "notice"
+      ]
+    },
+    {
+      "id": "reactions",
+      "file": "whitemon-reactions-v2.png",
+      "width": 1448,
+      "height": 1086,
+      "rowCropOffsetsY": [
+        0,
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      "actions": [
+        "click",
+        "hit",
+        "ko",
+        "recover",
+        "dizzy",
+        "drag"
+      ]
+    }
+  ]
+}
