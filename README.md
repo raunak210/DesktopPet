@@ -1,146 +1,97 @@
 # Desktop Pet 🐾
 
-A native macOS desktop companion with three summonable characters. The original Cute Girl has 240 character frames
-across movement, rest, reactions, expressions, gestures and activities, plus eight flying
-frames and 12 particle icons. All 60 behaviours use the refreshed artwork. She lives on top of your windows,
-walks along the Dock, climbs the screen edges, **flies anywhere on the screen**, and reacts to
-almost everything you do. No external dependencies: just Swift and Apple's native frameworks.
+A native macOS desktop companion. Summon pets that live on top of your windows, walk along
+the Dock, climb the screen edges, **fly anywhere on the screen**, and react to almost
+everything you do. No external dependencies: just Swift and Apple's native frameworks.
 
-Choose **Summon Cute Girl 🎀**, **Summon Blonde Girl 🌼**, or **Summon Whitemon 🥚**
-from the menu bar or any pet's right-click menu. These replace **Add a Friend**.
-An existing character's entry becomes **Call … Here** and recalls that same pet,
-including hidden or sleeping pets, without creating duplicates. Custom names and
-needs are saved; existing colored friends remain compatible. The six-pet limit
-still applies to new summons, while recall works at capacity.
+## Summoning pets
 
-**Blonde Girl** matches the supplied blonde sprite sheet, including her black bows
-and dark dress. She has all 60 actions with **480 authored animation frames**,
-registered origins, action-specific timing and transparent backgrounds. Inspect
-[her animation preview](build/blonde-animations.html) or read
-[her artwork notes](Resources/blonde-art.md). She uses the same interactions as
-Cute Girl and does not evolve.
+Choose a pet to **summon** from the menu bar or from any pet's right-click menu.
 
-**Whitemon is also available:** choose **Summon Whitemon 🥚** from the menu bar or any pet's
-right-click menu, or press **⌃⌥T**. Whitemon joins the existing pet and has all 60 actions,
-480 newly drawn animation frames, its own saved identity, name and needs. Once summoned, the command
-becomes **Call Whitemon Here**; it recalls the same pet and shows hidden pets. The six-pet
-limit still applies. Use **Say Goodbye to Whitemon** to dismiss it when another pet remains.
+- Up to six pets can be on screen together.
+- Summoning a pet that is already here calls that same pet back to you, even if it is hidden
+  or asleep. It never creates a duplicate.
+- Every pet has 60 actions, plus its own name and needs, which are saved between launches.
+- You can rename a pet, or say goodbye to it while another pet remains.
 
-**Whitemon has three evolution stages.** A new Whitemon starts with low needs (hunger 10%,
-energy 20%, happiness 10%). Once **all three reach 90%**, it becomes **Whitemon 2**. The same
-threshold evolves Whitemon 2 into **Whitemon 3**. Each change is saved; the
-pet keeps its identity and custom name. Whitemon 2 starts with every need at 50%, so it has to be
-raised to 90% again; Whitemon 3 keeps the needs it earned. The Evolution bar appears while another stage remains.
-The summon command recalls the same pet in any of its three forms.
+## Evolution
 
-**Neglect sends it back to the start.** If **any one** need of Whitemon 2 or Whitemon 3 falls to
-**10%**, it turns back into the first Whitemon with the low starting needs, and grows up again
-from there. It keeps its identity and custom name. Below 20% hunger or happiness it warns you;
-food in reach saves it right up to the last moment. Left alone from 90%, this takes roughly two
-hours. It naps before its energy gets that low, and time with the app closed never counts: an
-evolved pet comes back with every need at 20% or more.
+Some pets evolve through three stages. They start with low needs (hunger 10%, energy 20%,
+happiness 10%). Once **all three reach 90%**, the pet evolves to its next stage. The second
+stage starts with every need at 50%, so it has to be raised to 90% again; the final stage
+keeps the needs it earned. The Evolution bar appears while another stage remains, and a pet
+keeps its identity and custom name throughout.
 
-**Whitemon 3 uses flying artwork with the normal actions.** Its 480 frames cover the same
-60 actions as Whitemon 1 and 2. Walking uses a low flying cycle and running uses a dash cycle,
-with a small visual gap above the physical floor. Jumping, climbing, throwing, dropping,
-impact fainting, recovery, resting and activities use the ordinary interaction rules. Fly,
-Fly to a Window and Land Now remain separate actions controlled by the Can Fly setting.
-Drag and fainting use original poses from the newly supplied expanded reference sheet.
+**Neglect sends an evolved pet back to the start.** If **any one** need falls to **10%**, it
+returns to its first stage. Below 20% hunger or happiness it warns you, and food in reach
+saves it right up to the last moment. Left alone from 90%, this takes roughly two hours.
+Time with the app closed never counts: an evolved pet comes back with every need at 20% or more.
 
-Whitemon 2 and Whitemon 3 both use `sizeFactor: 1.2` (20% larger than Whitemon 1).
-Whitemon 2 keeps its approved design. Inspect the third form in
-[build/whitemon3-animations.html](build/whitemon3-animations.html), with details in
-[Whitemon 3 artwork notes](Resources/whitemon3-art.md).
-
-To tune it, edit `startingNeeds` and `evolution.at` in `Resources/whitemon.json` (and in
-`Tools/map_whitemon_v2.py`, which regenerates that file), then run `./build.sh`. Whitemon 2's
-own `startingNeeds` are in `Resources/whitemon2.json`. The way back is
-`devolution.at` in `Resources/whitemon2.json` and `Resources/whitemon3.json`; the stage 3 mapper
-copies the stage 2 value. Whitemon 2's
-new animation set has 480 drawn frames across all 60 actions, including a forward-leaning
-dash run. The previous character design is restored across all actions.
-Whitemon 2 renders at **1.2× Whitemon 1’s standing size**. Adjust `sizeFactor` in
-`Resources/whitemon2.json` (default `1.2`) to tune that ratio; the global Size setting
-scales all three stages. Frames keep their aligned origins to reduce jitter.
-See [Whitemon 2 artwork notes](Resources/whitemon2-art.md) for the sprites and rebuild steps;
-preview them in [build/whitemon2-animations.html](build/whitemon2-animations.html).
-
-Open [build/whitemon-animations.html](build/whitemon-animations.html) to inspect every sequence.
-The v2 artwork has eight new illustrated poses for each of the 60 actions, with shared
-registration anchors and action-specific timing. The previous sheets are kept alongside it.
-[Whitemon artwork notes](Resources/whitemon-art.md) describe the source, final prompts,
-frame mapping and regeneration commands. Voice reactions currently use
-the same voice catalogue as the original pet.
-
-The earlier purple sheets remain as `Resources/sheet-main.png` and `sheet-extra.png`, with
-their mapping in `Resources/pet-legacy.json`. The first black-background sheet is in `OldSheet/`.
+To tune this, edit `startingNeeds`, `evolution.at` and `devolution.at` in the pet's JSON file
+in `Resources/`, then run `./build.sh`.
 
 ## Build & run
 
 ```bash
-cd ~/DesktopPet
+git clone https://github.com/raunak210/DesktopPet.git
+cd DesktopPet
 ./build.sh
 open build/DesktopPet.app
 ```
 
 Needs the Xcode Command Line Tools (`xcode-select --install`) and macOS 13 or later.
 To keep it around, drag `build/DesktopPet.app` into `/Applications`, then turn on
-**Settings → Launch at Login** from her menu.
+**Settings → Launch at Login** from a pet's menu.
 
-There's no Dock icon. She lives in the **menu bar** (her face) and on your desktop.
-
-Open [build/animations.html](build/animations.html) to play every animation, change the preview
-background, mirror it, slow it down, or inspect individual frames. This local preview uses
-the same frame mapping and continuous breathing/step motion as the app.
+There's no Dock icon. Pets live in the **menu bar** and on your desktop.
 
 ## Interactions
 
-| You do | She does |
+| You do | Your pet does |
 |---|---|
-| **Click her body** | Giggles and sparkles ("poke") |
-| **Click her head** | Head pat: blushes, hearts float up |
-| **Double-click** | Jumps (while flying: she lands) |
-| **Click 6+ times quickly** | Gets annoyed 💢. Keep going (10+) and she faints, then gets back up |
-| **Move the cursor back and forth over her** | Petting: she gives a soft voice reaction and hearts float up |
-| **Scroll over her** | Tickles: she laughs |
-| **⌥ Option + scroll over her** | Resize her |
-| **Drag her** | Picks her up; she swings from where you grabbed her |
-| **Shake her while dragging** | She gets dizzy 💫 |
-| **Throw her** (drag and let go fast) | Flies with real physics, bounces off screen edges, may grab a wall and climb it. A hard landing knocks her out |
-| **Drop her from high up** | Sometimes she catches herself and flies off ("Hehe, I can fly!") |
-| **Click her while she flies** | She giggles and darts off somewhere else |
-| **Fly Around** (menu) | Takes off and flies between spots anywhere on the screen, with a sparkle trail, then lands on the floor or on top of a window. **Land Now** brings her down |
-| **Right-click her** | Her menu: stats, feed, ball, actions, rename, settings |
-| **Hover over her** while she walks | She stops and looks at you |
-| **Move the cursor near her** | She turns to look at it |
-| **Flick the cursor past her fast** | She's startled |
-| **Feed** (menu or ⌃⌥F) | A snack drops from the top of the screen; she runs over and eats it. Drag snacks anywhere, even onto windows |
-| **Play Ball** (menu or ⌃⌥B) | She chases and kicks the ball; you can throw it too. Double-click a toy to remove it |
+| **Click its body** | Giggles and sparkles ("poke") |
+| **Click its head** | Head pat: blushes, hearts float up |
+| **Double-click** | Jumps (while flying: it lands) |
+| **Click 6+ times quickly** | Gets annoyed 💢. Keep going (10+) and it faints, then gets back up |
+| **Move the cursor back and forth over your pet** | Petting: it gives a soft voice reaction and hearts float up |
+| **Scroll over your pet** | Tickles: it laughs |
+| **⌥ Option + scroll over your pet** | Resizes it |
+| **Drag your pet** | Picks it up; it swings from where you grabbed it |
+| **Shake your pet while dragging** | It gets dizzy 💫 |
+| **Throw your pet** (drag and let go fast) | Flies with real physics, bounces off screen edges, may grab a wall and climb it. A hard landing knocks it out |
+| **Drop your pet from high up** | Sometimes it catches itself and flies off ("Hehe, I can fly!") |
+| **Click your pet while it flies** | It giggles and darts off somewhere else |
+| **Fly Around** (menu) | Takes off and flies between spots anywhere on the screen, with a sparkle trail, then lands on the floor or on top of a window. **Land Now** brings it down |
+| **Right-click your pet** | Its menu: stats, feed, ball, actions, rename, settings |
+| **Hover over your pet** while it walks | It stops and looks at you |
+| **Move the cursor near your pet** | It turns to look at it |
+| **Flick the cursor past your pet fast** | It's startled |
+| **Feed** (menu or ⌃⌥F) | A snack drops from the top of the screen; it runs over and eats it. Drag snacks anywhere, even onto windows |
+| **Play Ball** (menu or ⌃⌥B) | It chases and kicks the ball; you can throw it too. Double-click a toy to remove it |
 | **Come Here** (menu or ⌃⌥C) | Runs to your cursor, or **flies** to it when it's far away or high up, and hovers beside it |
 | **Follow the Cursor** (menu) | Chases your cursor everywhere, flying up when it's out of reach |
-| **Activities** (menu) | Plays games 🎮, reads 📖, works on her laptop 💻, studies ✏️, eats ramen 🍜, drinks bubble tea 🧋, snacks 🍿, sings 🎤, hugs her bunny 🐰 or holds a big heart 💗 |
-| **Summon Cute Girl / Blonde Girl** (menu) | Adds the selected character or calls the existing one to you; wakes and shows her when needed |
-| **Summon Whitemon** (menu or ⌃⌥T) | Adds Whitemon alongside the existing pet; subsequent uses call the same Whitemon back, in any stage |
+| **Activities** (menu) | Plays games 🎮, reads 📖, works on its laptop 💻, studies ✏️, eats ramen 🍜, drinks bubble tea 🧋, snacks 🍿, sings 🎤, hugs its bunny 🐰 or holds a big heart 💗 |
+| **Summon** (menu, or ⌃⌥T for the evolving pet) | Adds the selected pet, or calls it back to you if it is already here |
 | **⌃⌥P** | Hide or show all pets |
-| **Sound 🔊** (menu or ⌃⌥S) | Turns her voice on or off. Off is silent at once, even mid-line. She says “Sound on!” in a bubble and giggles when it comes back on |
+| **Sound 🔊** (menu or ⌃⌥S) | Turns its voice on or off. Off is silent at once, even mid-line. It says “Sound on!” in a bubble and giggles when it comes back on |
 
-## Things she does on her own
+## Things pets do on their own
 
 - Walks, runs, sits, lies down, looks around, dances, flexes, thinks, chats in speech bubbles
 - **Flies**: takes off, roams to random spots anywhere on the screen (other screens too), hovers
-  with a little bob, and lands on the floor or a window top. She comes down when she's tired,
+  with a little bob, and lands on the floor or a window top. It comes down when it's tired,
   when food appears, or after about 50 seconds
-- Picks up activities by herself: gaming, reading, her laptop, studying, snacks, singing and more
+- Picks up activities by itself: gaming, reading, its laptop, studying, snacks, singing and more
 - **Jumps onto app windows and walks on top of them**, rides along when you move a window,
   and falls off when you close or minimise it
 - Climbs the left and right screen edges and leaps off
 - Plays peekaboo at the screen edge
-- **Needs**: hunger, energy and happiness drift over time (see them in her menu).
+- **Needs**: hunger, energy and happiness drift over time (see them in its menu).
   Hungry → asks for food. Tired → yawns and naps. Sad → cries. Feeding and petting fix it
 - Falls asleep when you've been away for 10 minutes and says "Welcome back!" when you return
 - Greets you by time of day and when your Mac wakes from sleep
 - Sometimes comments on the app you switch to (only the app name; nothing leaves your Mac)
-- Remembers her name and needs between launches
+- Remembers its name and needs between launches
 
 ## Settings (menu → Settings)
 
@@ -151,9 +102,9 @@ switch in the main menu (see above).
 ## Voice reactions
 
 The macOS alert effects have been replaced with 21 short voice lines across 12 actions.
-Most actions now play recorded clips of a real girl's voice (see
+Most actions now play recorded clips of a real voice (see
 [Recorded voice](#recorded-voice)). The rest are synthesized on-device using an installed
-English feminine voice (Samantha preferred), with a light, higher pitch and
+English voice (Samantha preferred), with a light, higher pitch and
 action-specific pacing.
 
 | Action | Reactions |
@@ -195,7 +146,7 @@ swiftc -O -swift-version 5 -module-cache-path build/ModuleCache \
 
 Some actions use free clips from [Pixabay](https://pixabay.com/sound-effects/), under the
 [Pixabay Content License](https://pixabay.com/service/license-summary/). The original
-downloads are kept in `Voices/`. Each was trimmed, faded and levelled to about −20 dBFS
+downloads are not included in this repository. Each was trimmed, faded and levelled to about −20 dBFS
 into the files below.
 
 | Action | File | Pixabay clip |
@@ -214,12 +165,11 @@ using a line ID from `Voice.swift`, for example `voice-happy-1.wav`, and rebuild
 
 ## Using a different sprite sheet
 
-Everything about the art is in `Resources/pet.json`:
+Each pet's art is described by a JSON file in `Resources/`, such as `pet.json`:
 
-- `flightOnly` defaults to false. All current characters use normal interaction physics;
-  Whitemon 3's flying appearance is in the artwork and frame anchors.
-- `sizeFactor` multiplies the global Size setting for a species (default `1.0`).
-  Whitemon 2 and Whitemon 3 both use `1.2`; `baseHeight` remains the source drawing’s normalization height.
+- `flightOnly` defaults to false. All current pets use normal interaction physics.
+- `sizeFactor` multiplies the global Size setting for a pet (default `1.0`).
+  `baseHeight` remains the source drawing’s normalization height.
 - `sheet` is the main sheet; `sheets` names extra ones (`{"extra": "sheet-extra.png"}`), and a
   section with `"sheet": "extra"` is cut from that one.
 - `sections`: a rectangle `[x0, y0, x1, y1]` (sheet pixels) and a frame `count` for each
@@ -254,7 +204,7 @@ Everything about the art is in `Resources/pet.json`:
   transparent copy of the sheet for the app to use instead. `./build.sh`
   makes it automatically with Apple's Vision subject-lifting model (the "Lift subject from
   background" feature in Photos), one frame at a time. It then fades the dark glow the art
-  has around light edges, removes loose specks, and draws one even black outline so she looks
+  has around light edges, removes loose specks, and draws one even black outline so it looks
   clean on white and dark backgrounds alike. Run it by hand with
   `./build/pet-tool --config Resources/pet.json --prepare-cutout`. Delete the PNG to fall back to
   plain colour keying.
@@ -278,7 +228,7 @@ swiftc -O -swift-version 5 -module-cache-path build/ModuleCache \
 ./build/sprite-tests
 ```
 
-The suite checks 60 animations in each of the five character libraries for valid frames, transparency, safe edges, consistent
+The suite checks 60 animations in each of the five pet art sets for valid frames, transparency, safe edges, consistent
 anchors, loop joins, final-frame holding, and continuous motion. It also retains the original
 background-removal and caption-overlap regressions.
 
